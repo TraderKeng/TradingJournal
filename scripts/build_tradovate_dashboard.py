@@ -38,12 +38,26 @@ MULTIPLIERS = {
     "GC": 100.0,
 }
 
-# Round-trip commission per contract (USD)
+# Round-trip commission per contract (USD) — Lucid default + Apex override
 COMMISSION_PER_CONTRACT = {
     "MNQ": 1.00,
     "MGC": 1.55,
     "6B":  5.05,
 }
+
+PROPFIRM_COMMISSION_OVERRIDES = {
+    "APEX": {
+        "MNQ": 1.04,  # $0.52/side
+        "MGC": 1.34,  # $0.67/side
+        "6B":  5.05,
+    },
+}
+
+def get_commission_rate(account_id: str, sym: str) -> float:
+    for prefix, rates in PROPFIRM_COMMISSION_OVERRIDES.items():
+        if account_id.upper().startswith(prefix) and sym in rates:
+            return rates[sym]
+    return COMMISSION_PER_CONTRACT.get(sym, 0.0)
 
 PRICE_DECIMALS = {
     "6B": 4,
@@ -185,7 +199,7 @@ def match_trades(orders):
         else:
             gross_pnl = (in_p - out_p) * mult * vol
 
-        comm_rate = COMMISSION_PER_CONTRACT.get(sym, 0.0)
+        comm_rate = get_commission_rate(m["acc"], sym)
         commission = round(comm_rate * vol, 2)
         net_pnl = round(gross_pnl - commission, 2)
         pts_diff = round(abs(out_p - in_p), dec)
