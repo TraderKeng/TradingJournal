@@ -1282,6 +1282,56 @@
         }
       ],
       "levels": []
+    },
+    "NQ": {
+      "title": "NQ | 2026-12-01 (TUE) Plan",
+      "created_hkt": "2026-12-01 22:06 HKT",
+      "notion_url": "https://app.notion.com/p/42968cfb782b81c7b929c5122aaf06a8",
+      "charts": [
+        {
+          "id": "c1",
+          "label": "Monthly",
+          "src": "plans/2026-12-01/NQ/1_Monthly.png",
+          "tv": "https://www.tradingview.com/x/SRHNY8wW/"
+        },
+        {
+          "id": "c2",
+          "label": "Weekly",
+          "src": "plans/2026-12-01/NQ/2_Weekly.png",
+          "tv": "https://www.tradingview.com/x/3chsPbGg/"
+        },
+        {
+          "id": "c3",
+          "label": "Daily",
+          "src": "plans/2026-12-01/NQ/3_Daily.png",
+          "tv": "https://www.tradingview.com/x/MuYSSbIh/"
+        },
+        {
+          "id": "c4",
+          "label": "Hourly",
+          "src": "plans/2026-12-01/NQ/4_Hourly.png",
+          "tv": "https://www.tradingview.com/x/aXaZi3UH/"
+        },
+        {
+          "id": "c5",
+          "label": "15m RTH",
+          "src": "plans/2026-12-01/NQ/5_15m_RTH.png",
+          "tv": "https://www.tradingview.com/x/bd0s5dnd/"
+        },
+        {
+          "id": "c6",
+          "label": "15m ETH",
+          "src": "plans/2026-12-01/NQ/6_15m_ETH.png",
+          "tv": "https://www.tradingview.com/x/Ro4kuih1/"
+        },
+        {
+          "id": "c7",
+          "label": "Update",
+          "src": "plans/2026-12-01/NQ/7_Update.png",
+          "tv": "https://www.tradingview.com/x/amblrTQk/"
+        }
+      ],
+      "levels": []
     }
   }
 }
