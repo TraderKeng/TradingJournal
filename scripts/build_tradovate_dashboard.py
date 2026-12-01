@@ -67,6 +67,7 @@ PRICE_DECIMALS = {
 # Known PropFirm account statuses (any future new Account ID auto-defaults to Active)
 ACCOUNT_STATUS_OVERRIDES = {
     "LFF02567128570001": {"status": "breached", "tag": "Breached"},
+    "APEX6366790000017": {"status": "breached", "tag": "Breached"},
 }
 
 WEEKDAY_NAMES = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
@@ -2299,13 +2300,16 @@ def main():
             acc_first_ts[a] = t["in_ts"]
     ordered_accs = sorted(acc_first_ts.keys(), key=lambda a: acc_first_ts[a])
 
-    # Build multi-account store (newest active account selected by default)
+    # Build multi-account store (newest Active account first & selected by default)
     multi_accounts = {}
     option_lines = []
-    default_acc_id = ordered_accs[-1] if ordered_accs else "ALL"
+    active_accs = [a for a in reversed(ordered_accs) if ACCOUNT_STATUS_OVERRIDES.get(a, {}).get("status", "active") != "breached"]
+    breached_accs = [a for a in reversed(ordered_accs) if ACCOUNT_STATUS_OVERRIDES.get(a, {}).get("status", "active") == "breached"]
+    display_order = active_accs + breached_accs
+    default_acc_id = active_accs[0] if active_accs else (display_order[0] if display_order else "ALL")
 
-    # Put newest accounts first in dropdown
-    for rev_idx, acc_id in enumerate(reversed(ordered_accs)):
+    for acc_id in display_order:
+        rev_idx = len(ordered_accs) - 1 - ordered_accs.index(acc_id)
         seq_num = len(ordered_accs) - rev_idx
         override = ACCOUNT_STATUS_OVERRIDES.get(acc_id, {"status": "active", "tag": "Active"})
         status = override["status"]

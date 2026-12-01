@@ -1261,5 +1261,27 @@
       ],
       "levels": []
     }
+  },
+  "2026-12-01": {
+    "GC": {
+      "title": "GC | 2026-12-01 (TUE) Plan",
+      "created_hkt": "2026-12-01",
+      "notion_url": "https://app.notion.com/p/42868cfb782b81f1b072ca117cd0c904",
+      "charts": [
+        {
+          "id": "c1",
+          "label": "Hourly",
+          "src": "plans/2026-12-01/GC/1_Hourly.png",
+          "tv": "https://www.tradingview.com/x/ftA8VTo1/"
+        },
+        {
+          "id": "c2",
+          "label": "15m",
+          "src": "plans/2026-12-01/GC/2_15m.png",
+          "tv": "https://www.tradingview.com/x/RZCcmBXz/"
+        }
+      ],
+      "levels": []
+    }
   }
 }
