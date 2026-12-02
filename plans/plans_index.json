@@ -1333,5 +1333,71 @@
       ],
       "levels": []
     }
+  },
+  "2026-12-02": {
+    "NQ": {
+      "title": "NQ | 2026-12-02 (WED) Plan",
+      "notion_url": "https://app.notion.com/p/42a68cfb782b81ebae0df7541d4365a1",
+      "timestamp_hkt": "2026-12-02 22:31",
+      "charts": [
+        {
+          "tf": "Monthly",
+          "path": "plans/2026-12-02/NQ/monthly_WfjOMYTl.png",
+          "tv_url": "https://www.tradingview.com/x/WfjOMYTl/"
+        },
+        {
+          "tf": "Weekly",
+          "path": "plans/2026-12-02/NQ/weekly_FfG5p1P3.png",
+          "tv_url": "https://www.tradingview.com/x/FfG5p1P3/"
+        },
+        {
+          "tf": "Daily",
+          "path": "plans/2026-12-02/NQ/daily_RpMWMkCI.png",
+          "tv_url": "https://www.tradingview.com/x/RpMWMkCI/"
+        },
+        {
+          "tf": "Hourly",
+          "path": "plans/2026-12-02/NQ/hourly_zE6mJd6W.png",
+          "tv_url": "https://www.tradingview.com/x/zE6mJd6W/"
+        },
+        {
+          "tf": "15m RTH",
+          "path": "plans/2026-12-02/NQ/15m_rth_YZYbhbMh.png",
+          "tv_url": "https://www.tradingview.com/x/YZYbhbMh/"
+        }
+      ]
+    },
+    "GC": {
+      "title": "GC | 2026-12-02 (TUE) Plan",
+      "notion_url": "https://app.notion.com/p/42968cfb782b81ee8ac6dea96a2369f2",
+      "timestamp_hkt": "2026-12-02 06:49",
+      "charts": [
+        {
+          "tf": "Monthly",
+          "path": "plans/2026-12-02/GC/monthly_GaZ5hhTf.png",
+          "tv_url": "https://www.tradingview.com/x/GaZ5hhTf/"
+        },
+        {
+          "tf": "Weekly",
+          "path": "plans/2026-12-02/GC/weekly_7O4DIKTW.png",
+          "tv_url": "https://www.tradingview.com/x/7O4DIKTW/"
+        },
+        {
+          "tf": "Daily",
+          "path": "plans/2026-12-02/GC/daily_JeX2tU1F.png",
+          "tv_url": "https://www.tradingview.com/x/JeX2tU1F/"
+        },
+        {
+          "tf": "Hourly",
+          "path": "plans/2026-12-02/GC/hourly_6s0zKbuh.png",
+          "tv_url": "https://www.tradingview.com/x/6s0zKbuh/"
+        },
+        {
+          "tf": "15m",
+          "path": "plans/2026-12-02/GC/15m_h912pXDy.png",
+          "tv_url": "https://www.tradingview.com/x/h912pXDy/"
+        }
+      ]
+    }
   }
 }

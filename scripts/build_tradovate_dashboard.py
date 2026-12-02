@@ -395,7 +395,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     }
   </style>
 </head>
-<body class="bg-[#0b0e14] text-[#e1e7ec] antialiased h-screen flex flex-col overflow-hidden">
+<body class="bg-[#0b0e14] text-[#e1e7ec] antialiased min-h-screen lg:h-screen flex flex-col overflow-y-auto lg:overflow-hidden">
 
   <!-- ================= TOP APP HEADER ================= -->
   <header class="flex-shrink-0 flex flex-col sm:flex-row sm:items-center justify-between px-4 sm:px-6 py-2.5 border-b border-[#1e2638] bg-[#0d121c] gap-2.5 z-30">
@@ -442,10 +442,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   </header>
 
   <!-- ================= VIEW 1: CALENDAR VIEW (LEFT: DATA PANE, RIGHT: CALENDAR) ================= -->
-  <main id="view-calendar" class="flex-1 overflow-hidden p-3 sm:p-5 flex flex-col lg:flex-row gap-4">
+  <main id="view-calendar" class="flex-1 lg:overflow-hidden p-3 sm:p-5 flex flex-col lg:flex-row gap-4">
 
     <!-- LEFT COLUMN: INDEPENDENT SCROLLABLE DATA PANE -->
-    <div class="w-full lg:w-[460px] xl:w-[500px] flex-shrink-0 overflow-y-auto space-y-3.5 pr-1.5 custom-scrollbar flex flex-col">
+    <div class="w-full lg:w-[460px] xl:w-[500px] flex-shrink-0 lg:overflow-y-auto space-y-3.5 lg:pr-1.5 custom-scrollbar flex flex-col">
 
       <!-- 1. MONTH TOP KPI CARDS (2-Column Grid) -->
       <div id="monthly-kpis-container" class="grid grid-cols-2 gap-2.5 flex-shrink-0">
@@ -514,7 +514,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     </div>
 
     <!-- RIGHT COLUMN: PINNED TRADING CALENDAR -->
-    <div class="flex-1 flex flex-col min-w-0 bg-[#121824] border border-[#1e2638] rounded-2xl p-4 sm:p-5 shadow-sm overflow-y-auto">
+    <div class="flex-1 flex flex-col min-w-0 bg-[#121824] border border-[#1e2638] rounded-2xl p-3.5 sm:p-5 shadow-sm lg:overflow-y-auto">
 
       <!-- Calendar Header (Arrow Month Stepper) -->
       <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-3 mb-3 border-b border-[#1e2638] gap-3 flex-shrink-0">
@@ -546,27 +546,32 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         </div>
       </div>
 
-      <!-- Weekday Headers -->
-      <div class="grid grid-cols-7 gap-2 mb-2 text-center text-xs font-bold text-[#8b9bb4] uppercase flex-shrink-0">
-        <div class="py-1">Sun</div>
-        <div class="py-1 text-white">Mon</div>
-        <div class="py-1 text-white">Tue</div>
-        <div class="py-1 text-white">Wed</div>
-        <div class="py-1 text-white">Thu</div>
-        <div class="py-1 text-white">Fri</div>
-        <div class="py-1">Sat</div>
-      </div>
+      <!-- Responsive Horizontal Scroll Wrapper for 7-col Calendar on Mobile -->
+      <div class="flex-1 flex flex-col overflow-x-auto custom-scrollbar pb-1">
+        <div class="min-w-[600px] flex-1 flex flex-col">
+          <!-- Weekday Headers -->
+          <div class="grid grid-cols-7 gap-2 mb-2 text-center text-xs font-bold text-[#8b9bb4] uppercase flex-shrink-0">
+            <div class="py-1">Sun</div>
+            <div class="py-1 text-white">Mon</div>
+            <div class="py-1 text-white">Tue</div>
+            <div class="py-1 text-white">Wed</div>
+            <div class="py-1 text-white">Thu</div>
+            <div class="py-1 text-white">Fri</div>
+            <div class="py-1">Sat</div>
+          </div>
 
-      <!-- Calendar Grid Cells -->
-      <div class="grid grid-cols-7 gap-2 sm:gap-2.5 text-xs font-mono flex-1 auto-rows-fr" id="calendar-grid">
-        <!-- Rendered dynamically via JS -->
+          <!-- Calendar Grid Cells -->
+          <div class="grid grid-cols-7 gap-2 sm:gap-2.5 text-xs font-mono flex-1 auto-rows-fr" id="calendar-grid">
+            <!-- Rendered dynamically via JS -->
+          </div>
+        </div>
       </div>
     </div>
 
   </main>
 
   <!-- ================= VIEW 2: DAILY DETAIL VIEW (3-PANE LAYOUT) ================= -->
-  <main id="view-daily" class="flex-1 flex flex-col overflow-hidden hidden px-3 sm:px-6 pb-3">
+  <main id="view-daily" class="flex-1 flex flex-col lg:overflow-hidden hidden px-3 sm:px-6 pb-8 lg:pb-3">
 
     <!-- 1. PART 1: TOP FIXED BLOCK -->
     <div class="flex-shrink-0 pt-2 pb-2.5 space-y-2.5 z-20 bg-[#0b0e14] border-b border-[#1e2638]">
@@ -606,7 +611,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           </button>
 
           <!-- Mini Calendar Date Picker Popover -->
-          <div id="date-dropdown-menu" class="hidden absolute right-0 top-11 w-[280px] bg-[#121824] border border-[#2b354d] rounded-2xl shadow-2xl p-3.5 z-50 select-none">
+          <div id="date-dropdown-menu" class="hidden absolute left-0 sm:left-auto sm:right-0 top-11 w-[280px] bg-[#121824] border border-[#2b354d] rounded-2xl shadow-2xl p-3.5 z-50 select-none">
             <div class="flex items-center justify-between mb-3">
               <button onclick="stepMiniCalMonth(-1); event.stopPropagation();" class="w-7 h-7 rounded-lg flex items-center justify-center text-[#8b9bb4] hover:text-white hover:bg-[#1e2638] transition-all" title="上一個月">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
@@ -654,10 +659,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     </div>
 
     <!-- 2. LOWER SPLIT SECTION: LEFT LOG vs RIGHT CHART -->
-    <div class="flex-1 flex flex-col lg:flex-row gap-3.5 overflow-hidden pt-2">
+    <div class="flex-1 flex flex-col lg:flex-row gap-3.5 lg:overflow-hidden pt-2">
 
       <!-- PART 2: LEFT PANEL - EXECUTION LOG -->
-      <section class="w-full lg:w-[500px] xl:w-[540px] flex-shrink-0 flex flex-col bg-[#121824] border border-[#1e2638] rounded-2xl overflow-hidden shadow-sm">
+      <section class="w-full lg:w-[500px] xl:w-[540px] max-h-[340px] lg:max-h-none flex-shrink-0 flex flex-col bg-[#121824] border border-[#1e2638] rounded-2xl overflow-hidden shadow-sm">
 
         <!-- Sticky Controls & Filters Area -->
         <div class="flex-shrink-0 px-3.5 py-2.5 bg-[#121824] border-b border-[#1e2638] space-y-2">
@@ -684,8 +689,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         </div>
 
         <!-- Scrollable Table Body Container -->
-        <div class="flex-1 overflow-y-auto">
-          <table class="w-full text-left">
+        <div class="flex-1 overflow-y-auto overflow-x-auto">
+          <table class="w-full min-w-[420px] text-left">
             <thead class="text-[#8b9bb4] uppercase text-xs font-bold border-b border-[#1e2638] bg-[#0f141e] sticky top-0 z-10">
               <tr>
                 <th class="py-2.5 px-3">#</th>
@@ -705,7 +710,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       </section>
 
       <!-- PART 3: RIGHT PANEL - MULTI-TIMEFRAME CHART -->
-      <section class="flex-1 flex flex-col bg-[#121824] border-2 border-blue-500/30 rounded-2xl overflow-y-auto custom-scrollbar shadow-xl p-3.5 sm:p-4 min-w-0">
+      <section class="flex-1 flex flex-col bg-[#121824] border-2 border-blue-500/30 rounded-2xl lg:overflow-y-auto custom-scrollbar shadow-xl p-3 sm:p-4 min-w-0">
 
         <!-- Chart Controls Header -->
         <div class="flex-shrink-0 flex flex-col sm:flex-row sm:items-center justify-between pb-2.5 mb-2.5 border-b border-[#1e2638] gap-2">
@@ -738,7 +743,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         </div>
 
         <!-- Fixed SVG Chart Viewport -->
-        <div id="chart-viewport" class="w-full min-h-[380px] sm:min-h-[430px] flex-shrink-0 rounded-xl bg-[#131722] border border-[#1e2638] flex items-center justify-center p-1">
+        <div id="chart-viewport" class="w-full min-h-[280px] sm:min-h-[420px] flex-shrink-0 rounded-xl bg-[#131722] border border-[#1e2638] flex items-center justify-center p-1">
           <!-- Rendered dynamically via JS -->
         </div>
 
