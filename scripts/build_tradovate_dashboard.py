@@ -68,6 +68,8 @@ PRICE_DECIMALS = {
 ACCOUNT_STATUS_OVERRIDES = {
     "LFF02567128570001": {"status": "breached", "tag": "Breached"},
     "APEX6366790000017": {"status": "breached", "tag": "Breached"},
+    "APEX6366790000018": {"status": "breached", "tag": "Breached"},
+    "APEX6366790000019": {"status": "breached", "tag": "Breached"},
 }
 
 WEEKDAY_NAMES = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
@@ -413,11 +415,17 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     </div>
 
     <div class="flex items-center gap-2 flex-wrap">
-      <!-- Multi-Account Switcher -->
-      <div class="flex items-center gap-1 bg-[#121824] px-2 py-1 rounded-xl border border-blue-500/35 text-xs font-semibold">
-        <span class="text-[10px] text-[#8b9bb4] hidden md:inline">帳號:</span>
+      <!-- Multi-Account Switcher (Active vs Breached Separate Pull-Down Menus) -->
+      <div id="active-account-wrap" class="flex items-center gap-1 bg-[#121824] px-2 py-1 rounded-xl border border-emerald-500/45 text-xs font-semibold transition-all">
+        <span class="text-[10px] text-emerald-400 hidden md:inline">Active:</span>
         <select id="account-selector" onchange="switchTradovateAccount(this.value)" class="bg-transparent text-white font-bold focus:outline-none cursor-pointer pr-1">
-          __ACCOUNT_OPTIONS_HTML__
+          __ACTIVE_ACCOUNT_OPTIONS_HTML__
+        </select>
+      </div>
+      <div id="breached-account-wrap" class="__BREACHED_WRAP_CLASS__ flex items-center gap-1 bg-[#121824] px-2 py-1 rounded-xl border border-rose-500/25 opacity-80 hover:opacity-100 text-xs font-semibold transition-all">
+        <span class="text-[10px] text-rose-400 hidden md:inline">Breached:</span>
+        <select id="breached-account-selector" onchange="switchTradovateAccount(this.value)" class="bg-transparent text-rose-300 font-bold focus:outline-none cursor-pointer pr-1">
+          __BREACHED_ACCOUNT_OPTIONS_HTML__
         </select>
       </div>
 
@@ -1148,10 +1156,35 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     // ==========================================
     // 2. NAVIGATION VIEW SWITCHER
     // ==========================================
+    function syncAccountDropdownUI(accId) {
+      const entry = tradovateAccountsDb[accId];
+      if (!entry) return;
+      const isBreached = entry.meta.status === 'breached';
+      const activeSel = document.getElementById('account-selector');
+      const breachedSel = document.getElementById('breached-account-selector');
+      const activeWrap = document.getElementById('active-account-wrap');
+      const breachedWrap = document.getElementById('breached-account-wrap');
+
+      if (isBreached) {
+        if (activeSel) activeSel.value = '';
+        if (breachedSel) breachedSel.value = accId;
+        if (activeWrap) activeWrap.className = "flex items-center gap-1 bg-[#121824] px-2 py-1 rounded-xl border border-[#1e2638] opacity-70 hover:opacity-100 text-xs font-semibold transition-all";
+        if (breachedWrap) breachedWrap.className = "flex items-center gap-1 bg-[#121824] px-2 py-1 rounded-xl border border-rose-500/60 shadow-sm text-xs font-semibold transition-all";
+      } else {
+        if (activeSel) activeSel.value = accId;
+        if (breachedSel) breachedSel.value = '';
+        if (activeWrap) activeWrap.className = "flex items-center gap-1 bg-[#121824] px-2 py-1 rounded-xl border border-emerald-500/50 shadow-sm text-xs font-semibold transition-all";
+        if (breachedWrap && !breachedWrap.classList.contains('hidden')) {
+          breachedWrap.className = "flex items-center gap-1 bg-[#121824] px-2 py-1 rounded-xl border border-rose-500/25 opacity-80 hover:opacity-100 text-xs font-semibold transition-all";
+        }
+      }
+    }
+
     function switchTradovateAccount(accId) {
-      if (!tradovateAccountsDb[accId]) return;
+      if (!accId || !tradovateAccountsDb[accId]) return;
       currentAccountId = accId;
       const entry = tradovateAccountsDb[accId];
+      syncAccountDropdownUI(accId);
       journalDb = { ...entry.data, bars: sharedBarsDb };
       allDatesSorted = Object.keys(journalDb.days).sort();
       DEFAULT_MONTH = journalDb.summary.month || '2026-11';
@@ -2265,6 +2298,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       if (entry && subEl) {
         subEl.innerText = `Tradovate 期貨實盤日誌 (${entry.meta.label}) ｜ 香港時間 (HKT) ｜ 估算手續費: MNQ $1 / MGC $1.55 / 6B $5.05`;
       }
+      syncAccountDropdownUI(currentAccountId);
     })();
     renderMonthSwitcher();
     renderMonthlyOverview();
@@ -2307,11 +2341,14 @@ def main():
 
     # Build multi-account store (newest Active account first & selected by default)
     multi_accounts = {}
-    option_lines = []
+    active_option_lines = ['<option value="" disabled hidden class="bg-[#121824] text-[#8b9bb4]">— 切換 Active 帳號 —</option>']
+    breached_option_lines = []
     active_accs = [a for a in reversed(ordered_accs) if ACCOUNT_STATUS_OVERRIDES.get(a, {}).get("status", "active") != "breached"]
     breached_accs = [a for a in reversed(ordered_accs) if ACCOUNT_STATUS_OVERRIDES.get(a, {}).get("status", "active") == "breached"]
     display_order = active_accs + breached_accs
     default_acc_id = active_accs[0] if active_accs else (display_order[0] if display_order else "ALL")
+
+    breached_option_lines.append(f'<option value="" class="bg-[#121824] text-[#8b9bb4]">🔴 歷史 Breached ({len(breached_accs)})</option>')
 
     for acc_id in display_order:
         rev_idx = len(ordered_accs) - 1 - ordered_accs.index(acc_id)
@@ -2327,15 +2364,21 @@ def main():
             "meta": {"id": acc_id, "label": label, "status": status},
             "data": build_journal_db(acc_trades, bars=None, account_label=acc_id),
         }
-        color_cls = "text-rose-400" if status == "breached" else "text-emerald-400"
-        option_lines.append(f'<option value="{acc_id}" class="bg-[#121824] {color_cls}">{icon} {label}</option>')
+        selected_attr = ' selected' if acc_id == default_acc_id else ''
+        if status == "breached":
+            breached_option_lines.append(f'<option value="{acc_id}"{selected_attr} class="bg-[#121824] text-rose-400">{icon} {label}</option>')
+        else:
+            active_option_lines.append(f'<option value="{acc_id}"{selected_attr} class="bg-[#121824] text-emerald-400">{icon} {label}</option>')
 
     all_db = build_journal_db(trades, bars=None, account_label="ALL")
     multi_accounts["ALL"] = {
         "meta": {"id": "ALL", "label": "全部帳號合計 (All)", "status": "all"},
         "data": all_db,
     }
-    option_lines.append('<option value="ALL" class="bg-[#121824] text-blue-300">📊 全部帳號合計 (All)</option>')
+    all_selected = ' selected' if default_acc_id == "ALL" else ''
+    active_option_lines.append(f'<option value="ALL"{all_selected} class="bg-[#121824] text-blue-300">📊 全部帳號合計 (All)</option>')
+
+    breached_wrap_class = "" if breached_accs else "hidden"
 
     full_export = {
         "default_account": default_acc_id,
@@ -2352,7 +2395,9 @@ def main():
 
     html_out = (
         HTML_TEMPLATE
-        .replace("__ACCOUNT_OPTIONS_HTML__", "\n          ".join(option_lines))
+        .replace("__ACTIVE_ACCOUNT_OPTIONS_HTML__", "\n          ".join(active_option_lines))
+        .replace("__BREACHED_ACCOUNT_OPTIONS_HTML__", "\n          ".join(breached_option_lines))
+        .replace("__BREACHED_WRAP_CLASS__", breached_wrap_class)
         .replace("__DEFAULT_ACCOUNT_ID__", default_acc_id)
         .replace("__MULTI_ACCOUNTS_JSON__", json.dumps(multi_accounts, ensure_ascii=False, separators=(",", ":")))
         .replace("__SHARED_BARS_JSON__", json.dumps(bars, ensure_ascii=False, separators=(",", ":")))
