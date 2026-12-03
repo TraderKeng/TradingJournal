@@ -1399,5 +1399,34 @@
         }
       ]
     }
+  },
+  "2026-12-03": {
+    "GC": {
+      "title": "GC | 2026-12-03 (THU) Plan",
+      "notion_url": "https://app.notion.com/p/42a68cfb782b8142a736d666f14595e9",
+      "timestamp_hkt": "2026-12-03 06:57",
+      "charts": [
+        {
+          "tf": "Weekly",
+          "path": "plans/2026-12-03/GC/weekly_Hhrg0vwp.png",
+          "tv_url": "https://www.tradingview.com/x/Hhrg0vwp/"
+        },
+        {
+          "tf": "Daily",
+          "path": "plans/2026-12-03/GC/daily_mFk3OPlp.png",
+          "tv_url": "https://www.tradingview.com/x/mFk3OPlp/"
+        },
+        {
+          "tf": "Hourly",
+          "path": "plans/2026-12-03/GC/hourly_CfcJmfZB.png",
+          "tv_url": "https://www.tradingview.com/x/CfcJmfZB/"
+        },
+        {
+          "tf": "15m",
+          "path": "plans/2026-12-03/GC/15m_HPOeZQ5D.png",
+          "tv_url": "https://www.tradingview.com/x/HPOeZQ5D/"
+        }
+      ]
+    }
   }
 }
