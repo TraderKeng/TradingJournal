@@ -549,16 +549,16 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         </div>
 
         <div class="flex items-center gap-3 text-xs">
-          <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span> 盈利日 (Win)</span>
-          <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span> 虧損日 (Loss)</span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span> <span id="legend-win-label">盈利日 (Win)</span></span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span> <span id="legend-loss-label">虧損日 (Loss)</span></span>
         </div>
       </div>
 
       <!-- Responsive Horizontal Scroll Wrapper for 7-col Calendar on Mobile -->
       <div class="flex-1 flex flex-col overflow-x-auto custom-scrollbar pb-1">
-        <div class="min-w-[600px] flex-1 flex flex-col">
+        <div id="calendar-scroll-inner" class="min-w-[600px] flex-1 flex flex-col">
           <!-- Weekday Headers -->
-          <div class="grid grid-cols-7 gap-2 mb-2 text-center text-xs font-bold text-[#8b9bb4] uppercase flex-shrink-0">
+          <div id="calendar-weekday-headers" class="grid grid-cols-7 gap-2 mb-2 text-center text-xs font-bold text-[#8b9bb4] uppercase flex-shrink-0">
             <div class="py-1">Sun</div>
             <div class="py-1 text-white">Mon</div>
             <div class="py-1 text-white">Tue</div>
@@ -1221,11 +1221,26 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     function stepCalendarMonth(delta) {
       const [y, m] = currentCalendarMonth.split('-').map(Number);
+      if (currentOverviewScope === 'all') {
+        const ny = y + delta;
+        const nm = String(m).padStart(2, '0');
+        currentCalendarMonth = `${ny}-${nm}`;
+        renderMonthSwitcher();
+        renderMonthlyOverview();
+        return;
+      }
       const d = new Date(y, m - 1 + delta, 1);
       const ny = d.getFullYear();
       const nm = String(d.getMonth() + 1).padStart(2, '0');
       currentCalendarMonth = `${ny}-${nm}`;
       currentOverviewScope = currentCalendarMonth;
+      renderMonthSwitcher();
+      renderMonthlyOverview();
+    }
+
+    function openMonthFromYearly(ym) {
+      currentCalendarMonth = ym;
+      currentOverviewScope = ym;
       renderMonthSwitcher();
       renderMonthlyOverview();
     }
@@ -1625,13 +1640,115 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       if (tip) tip.classList.add('hidden');
     }
 
-    function renderCalendar() {
+    const MONTH_SHORT_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+    function renderYearlyMonthlyGrid(year) {
       const grid = document.getElementById('calendar-grid');
+      const wkHeaders = document.getElementById('calendar-weekday-headers');
+      const scrollInner = document.getElementById('calendar-scroll-inner');
+      const legWin = document.getElementById('legend-win-label');
+      const legLoss = document.getElementById('legend-loss-label');
+
+      if (wkHeaders) wkHeaders.classList.add('hidden');
+      if (scrollInner) scrollInner.className = 'flex-1 flex flex-col';
+      if (legWin) legWin.innerText = '盈利月 (Win)';
+      if (legLoss) legLoss.innerText = '虧損月 (Loss)';
+
+      document.getElementById('calendar-month-title').innerText = `${year} 年 · 每月統計`;
+      grid.className = 'grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 text-xs font-mono flex-1 auto-rows-fr';
       grid.innerHTML = '';
 
+      for (let m = 1; m <= 12; m++) {
+        const mm = String(m).padStart(2, '0');
+        const ym = `${year}-${mm}`;
+
+        let tradingDays = 0, winDays = 0, lossDays = 0;
+        let tradesCount = 0, winTrades = 0, lossTrades = 0;
+        let netPnl = 0, grossProfit = 0, grossLoss = 0;
+
+        Object.values(journalDb.days).forEach(d => {
+          if (!d.date.startsWith(ym)) return;
+          tradingDays++;
+          netPnl += d.net_pnl;
+          if (d.net_pnl > 0) winDays++;
+          else if (d.net_pnl < 0) lossDays++;
+          tradesCount += d.trades_count;
+          winTrades += d.win_count;
+          lossTrades += d.loss_count;
+          d.trades.forEach(t => {
+            if (t.pnl > 0) grossProfit += t.pnl;
+            else if (t.pnl < 0) grossLoss += Math.abs(t.pnl);
+          });
+        });
+
+        const cell = document.createElement('div');
+        if (tradingDays > 0) {
+          const isWin = netPnl >= 0;
+          const bgClass = isWin
+            ? 'bg-emerald-500/10 border-emerald-500/40 hover:bg-emerald-500/20 text-emerald-400'
+            : 'bg-rose-500/10 border-rose-500/40 hover:bg-rose-500/20 text-rose-400';
+          const pnlText = isWin ? `+$${netPnl.toFixed(2)}` : `-$${Math.abs(netPnl).toFixed(2)}`;
+          const winRate = tradesCount > 0 ? ((winTrades / tradesCount) * 100).toFixed(1) : '0.0';
+          const pfText = grossLoss > 0 ? (grossProfit / grossLoss).toFixed(2) : (grossProfit > 0 ? '∞' : '0.00');
+
+          cell.className = `cal-cell active-day p-3.5 rounded-2xl border flex flex-col justify-between ${bgClass}`;
+          cell.onclick = () => openMonthFromYearly(ym);
+          cell.innerHTML = `
+            <div class="flex items-center justify-between gap-1">
+              <span class="font-extrabold text-sm text-white font-sans">${MONTH_SHORT_EN[m - 1]} <span class="text-[#8b9bb4] font-normal text-xs">${m}月</span></span>
+              <span class="text-[10px] px-1.5 py-0.5 rounded-md bg-[#0b0e14]/70 border border-current/25 text-gray-200 font-sans font-semibold">${tradingDays} 交易日</span>
+            </div>
+            <div class="my-2 space-y-1">
+              <span class="text-xl font-extrabold block font-mono tracking-tight">${pnlText}</span>
+              <div class="flex items-center gap-2 text-[11px] text-gray-200 font-sans font-semibold flex-wrap">
+                <span>勝率 ${winRate}%</span>
+                <span class="text-[#425068]">•</span>
+                <span>${tradesCount} 單</span>
+                <span class="text-[#425068]">•</span>
+                <span>PF ${pfText}</span>
+              </div>
+            </div>
+            <div class="text-[10px] text-[#8b9bb4] font-sans flex items-center justify-between gap-1 pt-1.5 border-t border-current/20 whitespace-nowrap">
+              <span>${winDays}勝日 ${lossDays}負日</span>
+              <span class="text-blue-400 underline font-semibold">查看月曆 ➔</span>
+            </div>
+          `;
+        } else {
+          cell.className = 'cal-cell p-3.5 rounded-2xl border border-[#1e2638] bg-[#0d121c] opacity-55 flex flex-col justify-between';
+          cell.innerHTML = `
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-xs text-[#8b9bb4] font-sans">${MONTH_SHORT_EN[m - 1]} <span class="text-[#425068] font-normal">${m}月</span></span>
+            </div>
+            <div class="text-center text-sm text-[#425068] my-3">--</div>
+            <div class="text-[10px] text-[#425068] font-sans text-center">無交易紀錄</div>
+          `;
+        }
+        grid.appendChild(cell);
+      }
+    }
+
+    function renderCalendar() {
+      const grid = document.getElementById('calendar-grid');
       const [yearStr, monthStr] = currentCalendarMonth.split('-');
       const year = parseInt(yearStr, 10);
       const month = parseInt(monthStr, 10);
+
+      if (currentOverviewScope === 'all') {
+        renderYearlyMonthlyGrid(year);
+        return;
+      }
+
+      const wkHeaders = document.getElementById('calendar-weekday-headers');
+      const scrollInner = document.getElementById('calendar-scroll-inner');
+      const legWin = document.getElementById('legend-win-label');
+      const legLoss = document.getElementById('legend-loss-label');
+      if (wkHeaders) wkHeaders.classList.remove('hidden');
+      if (scrollInner) scrollInner.className = 'min-w-[600px] flex-1 flex flex-col';
+      if (legWin) legWin.innerText = '盈利日 (Win)';
+      if (legLoss) legLoss.innerText = '虧損日 (Loss)';
+
+      grid.className = 'grid grid-cols-7 gap-2 sm:gap-2.5 text-xs font-mono flex-1 auto-rows-fr';
+      grid.innerHTML = '';
       document.getElementById('calendar-month-title').innerText = `${MONTH_NAMES_EN[month - 1]} ${year}`;
 
       const firstWeekday = new Date(year, month - 1, 1).getDay(); // 0=Sun..6=Sat
