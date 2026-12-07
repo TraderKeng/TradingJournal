@@ -1462,5 +1462,76 @@
         }
       ]
     }
+  },
+  "2026-12-07": {
+    "NQ": {
+      "title": "NQ | 2026-12-07 (MON) Plan",
+      "notion_url": "https://app.notion.com/p/42f68cfb782b81dc8237ee6eb6a50227",
+      "timestamp_hkt": "2026-12-07 22:10",
+      "charts": [
+        {
+          "tf": "Monthly",
+          "path": "plans/2026-12-07/NQ/monthly_O5MAfGuW.png",
+          "tv_url": "https://www.tradingview.com/x/O5MAfGuW/"
+        },
+        {
+          "tf": "Weekly",
+          "path": "plans/2026-12-07/NQ/weekly_W3qE1Odg.png",
+          "tv_url": "https://www.tradingview.com/x/W3qE1Odg/"
+        },
+        {
+          "tf": "Daily",
+          "path": "plans/2026-12-07/NQ/daily_CCLCQGNU.png",
+          "tv_url": "https://www.tradingview.com/x/CCLCQGNU/"
+        },
+        {
+          "tf": "Hourly",
+          "path": "plans/2026-12-07/NQ/hourly_Z1VDvdPs.png",
+          "tv_url": "https://www.tradingview.com/x/Z1VDvdPs/"
+        },
+        {
+          "tf": "15m RTH",
+          "path": "plans/2026-12-07/NQ/15m_rth_mU4KxmMi.png",
+          "tv_url": "https://www.tradingview.com/x/mU4KxmMi/"
+        },
+        {
+          "tf": "15m ETH",
+          "path": "plans/2026-12-07/NQ/15m_eth_AuyLPozl.png",
+          "tv_url": "https://www.tradingview.com/x/AuyLPozl/"
+        }
+      ]
+    },
+    "GC": {
+      "title": "GC | 2026-12-07 (MON) Plan",
+      "notion_url": "https://app.notion.com/p/42e68cfb782b81d58140da56fe2dbbdc",
+      "timestamp_hkt": "2026-12-07 06:53",
+      "charts": [
+        {
+          "tf": "Monthly",
+          "path": "plans/2026-12-07/GC/monthly_r8X58t3C.png",
+          "tv_url": "https://www.tradingview.com/x/r8X58t3C/"
+        },
+        {
+          "tf": "Weekly",
+          "path": "plans/2026-12-07/GC/weekly_cTnPs0dH.png",
+          "tv_url": "https://www.tradingview.com/x/cTnPs0dH/"
+        },
+        {
+          "tf": "Daily",
+          "path": "plans/2026-12-07/GC/daily_CFhhQImE.png",
+          "tv_url": "https://www.tradingview.com/x/CFhhQImE/"
+        },
+        {
+          "tf": "Hourly 1",
+          "path": "plans/2026-12-07/GC/hourly_1_Leo0g8x4.png",
+          "tv_url": "https://www.tradingview.com/x/Leo0g8x4/"
+        },
+        {
+          "tf": "Hourly 2",
+          "path": "plans/2026-12-07/GC/hourly_2_PrigT4he.png",
+          "tv_url": "https://www.tradingview.com/x/PrigT4he/"
+        }
+      ]
+    }
   }
 }
