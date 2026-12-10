@@ -1618,5 +1618,34 @@
         }
       ]
     }
+  },
+  "2026-12-10": {
+    "NQ": {
+      "title": "NQ | 2026-12-10 (THU) Plan",
+      "notion_url": "https://app.notion.com/p/43268cfb782b81efbb63dc5eba839d17",
+      "timestamp_hkt": "2026-12-10 21:20",
+      "charts": [
+        {
+          "tf": "Daily",
+          "path": "plans/2026-12-10/NQ/daily_rjhz0Ioq.png",
+          "tv_url": "https://www.tradingview.com/x/rjhz0Ioq/"
+        },
+        {
+          "tf": "Hourly",
+          "path": "plans/2026-12-10/NQ/hourly_HjYCuSg4.png",
+          "tv_url": "https://www.tradingview.com/x/HjYCuSg4/"
+        },
+        {
+          "tf": "15m RTH",
+          "path": "plans/2026-12-10/NQ/15m_rth_9ot3dbIk.png",
+          "tv_url": "https://www.tradingview.com/x/9ot3dbIk/"
+        },
+        {
+          "tf": "15m ETH",
+          "path": "plans/2026-12-10/NQ/15m_eth_sMuaF7he.png",
+          "tv_url": "https://www.tradingview.com/x/sMuaF7he/"
+        }
+      ]
+    }
   }
 }
