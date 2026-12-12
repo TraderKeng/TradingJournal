@@ -1647,5 +1647,34 @@
         }
       ]
     }
+  },
+  "2026-12-11": {
+    "GC": {
+      "title": "GC | 2026-12-11 (FRI) Plan",
+      "notion_url": "https://app.notion.com/p/43268cfb782b81329e37f05e8ba9960a",
+      "timestamp_hkt": "2026-12-11 07:19",
+      "charts": [
+        {
+          "tf": "Weekly",
+          "path": "plans/2026-12-11/GC/weekly_oBO4CxJo.png",
+          "tv_url": "https://www.tradingview.com/x/oBO4CxJo/"
+        },
+        {
+          "tf": "Daily",
+          "path": "plans/2026-12-11/GC/daily_awajnTDF.png",
+          "tv_url": "https://www.tradingview.com/x/awajnTDF/"
+        },
+        {
+          "tf": "Hourly",
+          "path": "plans/2026-12-11/GC/hourly_2v1kQxmo.png",
+          "tv_url": "https://www.tradingview.com/x/2v1kQxmo/"
+        },
+        {
+          "tf": "15m",
+          "path": "plans/2026-12-11/GC/15m_uQSdrc2I.png",
+          "tv_url": "https://www.tradingview.com/x/uQSdrc2I/"
+        }
+      ]
+    }
   }
 }
