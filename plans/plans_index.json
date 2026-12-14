@@ -1676,5 +1676,61 @@
         }
       ]
     }
+  },
+  "2026-12-14": {
+    "NQ": {
+      "title": "NQ | 2026-12-14 (MON) Plan",
+      "notion_url": "https://app.notion.com/p/43668cfb782b8171b87dfd9c6c3f335b",
+      "timestamp_hkt": "2026-12-14 22:29",
+      "charts": [
+        {
+          "tf": "Daily",
+          "path": "plans/2026-12-14/NQ/daily_AaULYVyk.png",
+          "tv_url": "https://www.tradingview.com/x/AaULYVyk/"
+        },
+        {
+          "tf": "Hourly",
+          "path": "plans/2026-12-14/NQ/hourly_UPdu95Yw.png",
+          "tv_url": "https://www.tradingview.com/x/UPdu95Yw/"
+        },
+        {
+          "tf": "15m RTH",
+          "path": "plans/2026-12-14/NQ/15m_rth_5AxfqDIU.png",
+          "tv_url": "https://www.tradingview.com/x/5AxfqDIU/"
+        },
+        {
+          "tf": "15m ETH",
+          "path": "plans/2026-12-14/NQ/15m_eth_iQSNKh1C.png",
+          "tv_url": "https://www.tradingview.com/x/iQSNKh1C/"
+        }
+      ]
+    },
+    "GC": {
+      "title": "GC | 2026-12-14 (MON) Plan",
+      "notion_url": "https://app.notion.com/p/43568cfb782b81ecbaaed40f0cf97853",
+      "timestamp_hkt": "2026-12-14 07:04",
+      "charts": [
+        {
+          "tf": "Weekly",
+          "path": "plans/2026-12-14/GC/weekly_Zniyy4aU.png",
+          "tv_url": "https://www.tradingview.com/x/Zniyy4aU/"
+        },
+        {
+          "tf": "Daily",
+          "path": "plans/2026-12-14/GC/daily_2BKLWYCx.png",
+          "tv_url": "https://www.tradingview.com/x/2BKLWYCx/"
+        },
+        {
+          "tf": "Hourly",
+          "path": "plans/2026-12-14/GC/hourly_A4JRVP6J.png",
+          "tv_url": "https://www.tradingview.com/x/A4JRVP6J/"
+        },
+        {
+          "tf": "15m",
+          "path": "plans/2026-12-14/GC/15m_aUnLW68F.png",
+          "tv_url": "https://www.tradingview.com/x/aUnLW68F/"
+        }
+      ]
+    }
   }
 }
