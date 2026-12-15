@@ -73,6 +73,7 @@ ACCOUNT_STATUS_OVERRIDES = {
     "APEX6366790000020": {"status": "breached", "tag": "Breached"},
     "APEX6366790000021": {"status": "breached", "tag": "Breached"},
     "APEX6366790000022": {"status": "breached", "tag": "Breached"},
+    "APEX6366790000023": {"status": "breached", "tag": "Breached"},
 }
 
 WEEKDAY_NAMES = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
