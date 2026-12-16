@@ -8,37 +8,37 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-20/NQ/1_Monthly.png",
+          "src": "2026-11-20/NQ/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/H2beVzJQ/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-20/NQ/2_Weekly.png",
+          "src": "2026-11-20/NQ/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/j7ek2PE6/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-20/NQ/3_Daily.png",
+          "src": "2026-11-20/NQ/3_Daily.png",
           "tv": "https://www.tradingview.com/x/I2xFpCNH/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-11-20/NQ/4_Hourly.png",
+          "src": "2026-11-20/NQ/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/I2xFpCNH/"
         },
         {
           "id": "c5",
           "label": "15m RTH",
-          "src": "plans/2026-11-20/NQ/5_15m_RTH.png",
+          "src": "2026-11-20/NQ/5_15m_RTH.png",
           "tv": "https://www.tradingview.com/x/Kus1cZrm/"
         },
         {
           "id": "c6",
           "label": "15m ETH",
-          "src": "plans/2026-11-20/NQ/6_15m_ETH.png",
+          "src": "2026-11-20/NQ/6_15m_ETH.png",
           "tv": "https://www.tradingview.com/x/V1RWJN2G/"
         }
       ],
@@ -85,37 +85,37 @@
         {
           "id": "c1",
           "label": "Weekly",
-          "src": "plans/2026-11-02/GC/1_Weekly.png",
+          "src": "2026-11-02/GC/1_Weekly.png",
           "tv": "https://www.tradingview.com/x/RcWLhqca/"
         },
         {
           "id": "c2",
           "label": "Weekly #2",
-          "src": "plans/2026-11-02/GC/2_Weekly.png",
+          "src": "2026-11-02/GC/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/39pE22hO/"
         },
         {
           "id": "c3",
           "label": "Hourly",
-          "src": "plans/2026-11-02/GC/3_Hourly.png",
+          "src": "2026-11-02/GC/3_Hourly.png",
           "tv": "https://www.tradingview.com/x/DuDY4XiF/"
         },
         {
           "id": "c4",
           "label": "Update",
-          "src": "plans/2026-11-02/GC/4_Update_GC.png",
+          "src": "2026-11-02/GC/4_Update_GC.png",
           "tv": "https://www.tradingview.com/x/d1m7D1wk"
         },
         {
           "id": "c5",
           "label": "Update #2",
-          "src": "plans/2026-11-02/GC/5_chart.png",
+          "src": "2026-11-02/GC/5_chart.png",
           "tv": "https://www.tradingview.com/x/tCFMzM87"
         },
         {
           "id": "c6",
           "label": "Chart 6",
-          "src": "plans/2026-11-02/GC/6_Chart_6.png",
+          "src": "2026-11-02/GC/6_Chart_6.png",
           "tv": "https://www.tradingview.com/x/sbSvi3Br/"
         }
       ],
@@ -131,19 +131,19 @@
         {
           "id": "c1",
           "label": "Weekly",
-          "src": "plans/2026-11-03/HSF/1_Weekly.png",
+          "src": "2026-11-03/HSF/1_Weekly.png",
           "tv": "https://www.tradingview.com/x/h1agOVna/"
         },
         {
           "id": "c2",
           "label": "Daily",
-          "src": "plans/2026-11-03/HSF/2_Daily.png",
+          "src": "2026-11-03/HSF/2_Daily.png",
           "tv": "https://www.tradingview.com/x/sOLPIje1/"
         },
         {
           "id": "c3",
           "label": "Hourly",
-          "src": "plans/2026-11-03/HSF/3_Hourly.png",
+          "src": "2026-11-03/HSF/3_Hourly.png",
           "tv": "https://www.tradingview.com/x/7R2SIOcM/"
         }
       ],
@@ -157,19 +157,19 @@
         {
           "id": "c1",
           "label": "Daily",
-          "src": "plans/2026-11-03/GC/1_Daily.png",
+          "src": "2026-11-03/GC/1_Daily.png",
           "tv": "https://www.tradingview.com/x/4jf6srHQ/"
         },
         {
           "id": "c2",
           "label": "Hourly",
-          "src": "plans/2026-11-03/GC/2_Hourly.png",
+          "src": "2026-11-03/GC/2_Hourly.png",
           "tv": "https://www.tradingview.com/x/JkC7G2uh/"
         },
         {
           "id": "c3",
           "label": "15m",
-          "src": "plans/2026-11-03/GC/3_15m.png",
+          "src": "2026-11-03/GC/3_15m.png",
           "tv": "https://www.tradingview.com/x/DDJuqxtK/"
         }
       ],
@@ -185,31 +185,31 @@
         {
           "id": "c1",
           "label": "Weekly",
-          "src": "plans/2026-11-04/NQ/1_Weekly.png",
+          "src": "2026-11-04/NQ/1_Weekly.png",
           "tv": "https://www.tradingview.com/x/2t0xWvvn/"
         },
         {
           "id": "c2",
           "label": "Daily",
-          "src": "plans/2026-11-04/NQ/2_Daily.png",
+          "src": "2026-11-04/NQ/2_Daily.png",
           "tv": "https://www.tradingview.com/x/LQBOTrWu/"
         },
         {
           "id": "c3",
           "label": "Hourly",
-          "src": "plans/2026-11-04/NQ/3_Hourly.png",
+          "src": "2026-11-04/NQ/3_Hourly.png",
           "tv": "https://www.tradingview.com/x/kScqlRVb/"
         },
         {
           "id": "c4",
           "label": "15m RTH",
-          "src": "plans/2026-11-04/NQ/4_15m_RTH.png",
+          "src": "2026-11-04/NQ/4_15m_RTH.png",
           "tv": "https://www.tradingview.com/x/w7z06YmQ/"
         },
         {
           "id": "c5",
           "label": "15m ETH",
-          "src": "plans/2026-11-04/NQ/5_15m_ETH.png",
+          "src": "2026-11-04/NQ/5_15m_ETH.png",
           "tv": "https://www.tradingview.com/x/t3qP4r2Y/"
         }
       ],
@@ -223,19 +223,19 @@
         {
           "id": "c1",
           "label": "Daily",
-          "src": "plans/2026-11-04/GC/1_Daily.png",
+          "src": "2026-11-04/GC/1_Daily.png",
           "tv": "https://www.tradingview.com/x/1NYz9jpm/"
         },
         {
           "id": "c2",
           "label": "Hourly",
-          "src": "plans/2026-11-04/GC/2_Hourly.png",
+          "src": "2026-11-04/GC/2_Hourly.png",
           "tv": "https://www.tradingview.com/x/VEDdeMQ4/"
         },
         {
           "id": "c3",
           "label": "Chart 3",
-          "src": "plans/2026-11-04/GC/3_Chart_3.png",
+          "src": "2026-11-04/GC/3_Chart_3.png",
           "tv": "https://www.tradingview.com/x/x7AvajXC"
         }
       ],
@@ -251,25 +251,25 @@
         {
           "id": "c1",
           "label": "Daily",
-          "src": "plans/2026-11-05/NQ/1_Daily.png",
+          "src": "2026-11-05/NQ/1_Daily.png",
           "tv": "https://www.tradingview.com/x/mpiLEWyR/"
         },
         {
           "id": "c2",
           "label": "Hourly",
-          "src": "plans/2026-11-05/NQ/2_Hourly.png",
+          "src": "2026-11-05/NQ/2_Hourly.png",
           "tv": "https://www.tradingview.com/x/KUzFpGfO/"
         },
         {
           "id": "c3",
           "label": "15m ETH",
-          "src": "plans/2026-11-05/NQ/3_15m_ETH.png",
+          "src": "2026-11-05/NQ/3_15m_ETH.png",
           "tv": "https://www.tradingview.com/x/jFwVse3D/"
         },
         {
           "id": "c4",
           "label": "15m RTH",
-          "src": "plans/2026-11-05/NQ/4_15m_RTH.png",
+          "src": "2026-11-05/NQ/4_15m_RTH.png",
           "tv": "https://www.tradingview.com/x/KiYj7GbK/"
         }
       ],
@@ -285,19 +285,19 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-06/GC/1_Monthly.png",
+          "src": "2026-11-06/GC/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/yjnpHrEU/"
         },
         {
           "id": "c2",
           "label": "Daily",
-          "src": "plans/2026-11-06/GC/2_Daily.png",
+          "src": "2026-11-06/GC/2_Daily.png",
           "tv": "https://www.tradingview.com/x/rq4SfR3P/"
         },
         {
           "id": "c3",
           "label": "15m",
-          "src": "plans/2026-11-06/GC/3_15m.png",
+          "src": "2026-11-06/GC/3_15m.png",
           "tv": "https://www.tradingview.com/x/QE5DanW7/"
         }
       ],
@@ -313,37 +313,37 @@
         {
           "id": "c1",
           "label": "Daily",
-          "src": "plans/2026-11-09/NQ/1_Daily.png",
+          "src": "2026-11-09/NQ/1_Daily.png",
           "tv": "https://www.tradingview.com/x/QpsVLOQG/"
         },
         {
           "id": "c2",
           "label": "Hourly",
-          "src": "plans/2026-11-09/NQ/2_Hourly.png",
+          "src": "2026-11-09/NQ/2_Hourly.png",
           "tv": "https://www.tradingview.com/x/QL0ARxqr/"
         },
         {
           "id": "c3",
           "label": "1m",
-          "src": "plans/2026-11-09/NQ/3_1m.png",
+          "src": "2026-11-09/NQ/3_1m.png",
           "tv": "https://www.tradingview.com/x/nZ3Er1ya/"
         },
         {
           "id": "c4",
           "label": "15m RTH",
-          "src": "plans/2026-11-09/NQ/4_15m_RTH.png",
+          "src": "2026-11-09/NQ/4_15m_RTH.png",
           "tv": "https://www.tradingview.com/x/pdZK7Bxt/"
         },
         {
           "id": "c5",
           "label": "Update",
-          "src": "plans/2026-11-09/NQ/5_NQ_Update.png",
+          "src": "2026-11-09/NQ/5_NQ_Update.png",
           "tv": "https://www.tradingview.com/x/8lhMLQRs/"
         },
         {
           "id": "c6",
           "label": "Chart 6",
-          "src": "plans/2026-11-09/NQ/6_Chart_6.png",
+          "src": "2026-11-09/NQ/6_Chart_6.png",
           "tv": "https://www.tradingview.com/x/jVImfJrS/"
         }
       ],
@@ -357,43 +357,43 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-09/GC/1_Monthly.png",
+          "src": "2026-11-09/GC/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/bwmacnHO/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-09/GC/2_Weekly.png",
+          "src": "2026-11-09/GC/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/BtEZglGH/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-09/GC/3_Daily.png",
+          "src": "2026-11-09/GC/3_Daily.png",
           "tv": "https://www.tradingview.com/x/0kDqlS7M/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-11-09/GC/4_Hourly.png",
+          "src": "2026-11-09/GC/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/mVC3D0Ew/"
         },
         {
           "id": "c5",
           "label": "Hourly #2",
-          "src": "plans/2026-11-09/GC/5_Hourly.png",
+          "src": "2026-11-09/GC/5_Hourly.png",
           "tv": "https://www.tradingview.com/x/oMrQodSk/"
         },
         {
           "id": "c6",
           "label": "15m",
-          "src": "plans/2026-11-09/GC/6_15m.png",
+          "src": "2026-11-09/GC/6_15m.png",
           "tv": "https://www.tradingview.com/x/i9oC2I3b/"
         },
         {
           "id": "c7",
           "label": "Chart 7",
-          "src": "plans/2026-11-09/GC/7_Chart_7.png",
+          "src": "2026-11-09/GC/7_Chart_7.png",
           "tv": "https://www.tradingview.com/x/TscZC5sV"
         }
       ],
@@ -409,25 +409,25 @@
         {
           "id": "c1",
           "label": "Weekly",
-          "src": "plans/2026-11-10/NQ/1_Weekly.png",
+          "src": "2026-11-10/NQ/1_Weekly.png",
           "tv": "https://www.tradingview.com/x/QcyzHHc2/"
         },
         {
           "id": "c2",
           "label": "Daily",
-          "src": "plans/2026-11-10/NQ/2_Daily.png",
+          "src": "2026-11-10/NQ/2_Daily.png",
           "tv": "https://www.tradingview.com/x/exZTCqFn/"
         },
         {
           "id": "c3",
           "label": "Hourly",
-          "src": "plans/2026-11-10/NQ/3_Hourly.png",
+          "src": "2026-11-10/NQ/3_Hourly.png",
           "tv": "https://www.tradingview.com/x/AFZIkDak/"
         },
         {
           "id": "c4",
           "label": "15m RTH",
-          "src": "plans/2026-11-10/NQ/4_15m_RTH.png",
+          "src": "2026-11-10/NQ/4_15m_RTH.png",
           "tv": "https://www.tradingview.com/x/oqlZ9o9b/"
         }
       ],
@@ -441,19 +441,19 @@
         {
           "id": "c1",
           "label": "Weekly",
-          "src": "plans/2026-11-10/GC/1_Weekly.png",
+          "src": "2026-11-10/GC/1_Weekly.png",
           "tv": "https://www.tradingview.com/x/P15l5PVq/"
         },
         {
           "id": "c2",
           "label": "Daily",
-          "src": "plans/2026-11-10/GC/2_Daily.png",
+          "src": "2026-11-10/GC/2_Daily.png",
           "tv": "https://www.tradingview.com/x/kC3awWMj/"
         },
         {
           "id": "c3",
           "label": "Hourly",
-          "src": "plans/2026-11-10/GC/3_Hourly.png",
+          "src": "2026-11-10/GC/3_Hourly.png",
           "tv": "https://www.tradingview.com/x/xs8o7zGv/"
         }
       ],
@@ -469,37 +469,37 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-12/GC/1_Monthly.png",
+          "src": "2026-11-12/GC/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/T9tAErsn/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-12/GC/2_Weekly.png",
+          "src": "2026-11-12/GC/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/78YuxhgE/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-12/GC/3_Daily.png",
+          "src": "2026-11-12/GC/3_Daily.png",
           "tv": "https://www.tradingview.com/x/2zw9LCwV/"
         },
         {
           "id": "c4",
           "label": "Chart 4",
-          "src": "plans/2026-11-12/GC/4_chart.png",
+          "src": "2026-11-12/GC/4_chart.png",
           "tv": "https://www.tradingview.com/x/iiejKxec/"
         },
         {
           "id": "c5",
           "label": "Hourly",
-          "src": "plans/2026-11-12/GC/5_Hourly.png",
+          "src": "2026-11-12/GC/5_Hourly.png",
           "tv": "https://www.tradingview.com/x/bwFY5CyE/"
         },
         {
           "id": "c6",
           "label": "Update",
-          "src": "plans/2026-11-12/GC/6_GC_Update.png",
+          "src": "2026-11-12/GC/6_GC_Update.png",
           "tv": "https://www.tradingview.com/x/KV3Bf5ZB/"
         }
       ],
@@ -515,43 +515,43 @@
         {
           "id": "c1",
           "label": "Weekly",
-          "src": "plans/2026-11-13/NQ/1_Weekly.png",
+          "src": "2026-11-13/NQ/1_Weekly.png",
           "tv": "https://www.tradingview.com/x/WfPh1dL0/"
         },
         {
           "id": "c2",
           "label": "Daily",
-          "src": "plans/2026-11-13/NQ/2_Daily.png",
+          "src": "2026-11-13/NQ/2_Daily.png",
           "tv": "https://www.tradingview.com/x/kh9Jd2G2/"
         },
         {
           "id": "c3",
           "label": "Hourly",
-          "src": "plans/2026-11-13/NQ/3_Hourly.png",
+          "src": "2026-11-13/NQ/3_Hourly.png",
           "tv": "https://www.tradingview.com/x/wpYUwzf4/"
         },
         {
           "id": "c4",
           "label": "15m",
-          "src": "plans/2026-11-13/NQ/4_15m.png",
+          "src": "2026-11-13/NQ/4_15m.png",
           "tv": "https://www.tradingview.com/x/KNxkApYU/"
         },
         {
           "id": "c5",
           "label": "15m RTH",
-          "src": "plans/2026-11-13/NQ/5_15m_RTH.png",
+          "src": "2026-11-13/NQ/5_15m_RTH.png",
           "tv": "https://www.tradingview.com/x/TsXoECCo/"
         },
         {
           "id": "c6",
           "label": "Update",
-          "src": "plans/2026-11-13/NQ/6_chart.png",
+          "src": "2026-11-13/NQ/6_chart.png",
           "tv": "https://www.tradingview.com/x/kgdlwWEt/"
         },
         {
           "id": "c7",
           "label": "Update #2",
-          "src": "plans/2026-11-13/NQ/7_chart.png",
+          "src": "2026-11-13/NQ/7_chart.png",
           "tv": "https://www.tradingview.com/x/kgdlwWEt/"
         }
       ],
@@ -565,31 +565,31 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-13/GC/1_Monthly.png",
+          "src": "2026-11-13/GC/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/aMmTQU7Z/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-13/GC/2_Weekly.png",
+          "src": "2026-11-13/GC/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/BGUIrMYi/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-13/GC/3_Daily.png",
+          "src": "2026-11-13/GC/3_Daily.png",
           "tv": "https://www.tradingview.com/x/mQ8EnUvg/"
         },
         {
           "id": "c4",
           "label": "Monthly #2",
-          "src": "plans/2026-11-13/GC/4_Monthly.png",
+          "src": "2026-11-13/GC/4_Monthly.png",
           "tv": "https://www.tradingview.com/x/mlL0IEkU/"
         },
         {
           "id": "c5",
           "label": "15m",
-          "src": "plans/2026-11-13/GC/5_15m.png",
+          "src": "2026-11-13/GC/5_15m.png",
           "tv": "https://www.tradingview.com/x/Femjn3q0/"
         }
       ],
@@ -605,31 +605,31 @@
         {
           "id": "c1",
           "label": "Daily",
-          "src": "plans/2026-11-16/NQ/1_Daily.png",
+          "src": "2026-11-16/NQ/1_Daily.png",
           "tv": "https://www.tradingview.com/x/J9Nyu9hL/"
         },
         {
           "id": "c2",
           "label": "Hourly",
-          "src": "plans/2026-11-16/NQ/2_Hourly.png",
+          "src": "2026-11-16/NQ/2_Hourly.png",
           "tv": "https://www.tradingview.com/x/aM15vHnL/"
         },
         {
           "id": "c3",
           "label": "15m RTH",
-          "src": "plans/2026-11-16/NQ/3_15m_RTH.png",
+          "src": "2026-11-16/NQ/3_15m_RTH.png",
           "tv": "https://www.tradingview.com/x/x1ppf2V4/"
         },
         {
           "id": "c4",
           "label": "15m ETH",
-          "src": "plans/2026-11-16/NQ/4_15m_ETH.png",
+          "src": "2026-11-16/NQ/4_15m_ETH.png",
           "tv": "https://www.tradingview.com/x/ksNDMBDx/"
         },
         {
           "id": "c5",
           "label": "1m",
-          "src": "plans/2026-11-16/NQ/5_1m.png",
+          "src": "2026-11-16/NQ/5_1m.png",
           "tv": "https://www.tradingview.com/x/eIyJNRzU/"
         }
       ],
@@ -643,25 +643,25 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-16/GC/1_Monthly.png",
+          "src": "2026-11-16/GC/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/frwhTWB1/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-16/GC/2_Weekly.png",
+          "src": "2026-11-16/GC/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/frwhTWB1/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-16/GC/3_Daily.png",
+          "src": "2026-11-16/GC/3_Daily.png",
           "tv": "https://www.tradingview.com/x/0J7CRUgm/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-11-16/GC/4_Hourly.png",
+          "src": "2026-11-16/GC/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/hOAVHr1s/"
         }
       ],
@@ -677,43 +677,43 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-17/NQ/1_Monthly.png",
+          "src": "2026-11-17/NQ/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/0KRelgJG/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-17/NQ/2_Weekly.png",
+          "src": "2026-11-17/NQ/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/3vacY39R/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-17/NQ/3_Daily.png",
+          "src": "2026-11-17/NQ/3_Daily.png",
           "tv": "https://www.tradingview.com/x/198goc6x/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-11-17/NQ/4_Hourly.png",
+          "src": "2026-11-17/NQ/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/FCVcbLuZ/"
         },
         {
           "id": "c5",
           "label": "15m RTH",
-          "src": "plans/2026-11-17/NQ/5_15m_RTH.png",
+          "src": "2026-11-17/NQ/5_15m_RTH.png",
           "tv": "https://www.tradingview.com/x/vB5ZVIoh/"
         },
         {
           "id": "c6",
           "label": "15m ETH",
-          "src": "plans/2026-11-17/NQ/6_15m_ETH.png",
+          "src": "2026-11-17/NQ/6_15m_ETH.png",
           "tv": "https://www.tradingview.com/x/T2TbZ1TX/"
         },
         {
           "id": "c7",
           "label": "Update",
-          "src": "plans/2026-11-17/NQ/7_NQ_Update.png",
+          "src": "2026-11-17/NQ/7_NQ_Update.png",
           "tv": "https://www.tradingview.com/x/MNKBFgdu/"
         }
       ],
@@ -727,37 +727,37 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-17/GC/1_Monthly.png",
+          "src": "2026-11-17/GC/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/Xm07bhkh/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-17/GC/2_Weekly.png",
+          "src": "2026-11-17/GC/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/txNMHwxE/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-17/GC/3_Daily.png",
+          "src": "2026-11-17/GC/3_Daily.png",
           "tv": "https://www.tradingview.com/x/Wh2Z9hqt/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-11-17/GC/4_Hourly.png",
+          "src": "2026-11-17/GC/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/WpiRRKDU/"
         },
         {
           "id": "c5",
           "label": "15m",
-          "src": "plans/2026-11-17/GC/5_15m.png",
+          "src": "2026-11-17/GC/5_15m.png",
           "tv": "https://www.tradingview.com/x/8rY9QDvJ/"
         },
         {
           "id": "c6",
           "label": "Update",
-          "src": "plans/2026-11-17/GC/6_GC_Update.png",
+          "src": "2026-11-17/GC/6_GC_Update.png",
           "tv": "https://www.tradingview.com/x/LrPrvXiE/"
         }
       ],
@@ -773,31 +773,31 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-18/BTC/1_Monthly.png",
+          "src": "2026-11-18/BTC/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/Ygqvj1SB/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-18/BTC/2_Weekly.png",
+          "src": "2026-11-18/BTC/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/djGGJH3q/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-18/BTC/3_Daily.png",
+          "src": "2026-11-18/BTC/3_Daily.png",
           "tv": "https://www.tradingview.com/x/OMYMU6Rd/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-11-18/BTC/4_Hourly.png",
+          "src": "2026-11-18/BTC/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/rZNP1GyU/"
         },
         {
           "id": "c5",
           "label": "Update",
-          "src": "plans/2026-11-18/BTC/5_BTC_Update.png",
+          "src": "2026-11-18/BTC/5_BTC_Update.png",
           "tv": "https://www.tradingview.com/x/RvvfBYj2/"
         }
       ],
@@ -811,7 +811,7 @@
         {
           "id": "c1",
           "label": "15m",
-          "src": "plans/2026-11-18/GC/1_15m_Consolidation.png",
+          "src": "2026-11-18/GC/1_15m_Consolidation.png",
           "tv": "https://www.tradingview.com/x/44V2azGL/"
         }
       ],
@@ -827,31 +827,31 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-19/NQ/1_Monthly.png",
+          "src": "2026-11-19/NQ/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/301UKEd0/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-19/NQ/2_Weekly.png",
+          "src": "2026-11-19/NQ/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/nFLSH8eb/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-19/NQ/3_Daily.png",
+          "src": "2026-11-19/NQ/3_Daily.png",
           "tv": "https://www.tradingview.com/x/tAfAWZf6/"
         },
         {
           "id": "c4",
           "label": "15m",
-          "src": "plans/2026-11-19/NQ/4_15m.png",
+          "src": "2026-11-19/NQ/4_15m.png",
           "tv": "https://www.tradingview.com/x/N31j4p4u/"
         },
         {
           "id": "c5",
           "label": "Update",
-          "src": "plans/2026-11-19/NQ/5_chart.png",
+          "src": "2026-11-19/NQ/5_chart.png",
           "tv": "https://www.tradingview.com/x/6xJPCvOe/"
         }
       ],
@@ -867,37 +867,37 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-23/NQ/1_Monthly.png",
+          "src": "2026-11-23/NQ/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/qEdIScSX/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-23/NQ/2_Weekly.png",
+          "src": "2026-11-23/NQ/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/EVww3Te9/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-23/NQ/3_Daily.png",
+          "src": "2026-11-23/NQ/3_Daily.png",
           "tv": "https://www.tradingview.com/x/t8Cg3Wh0/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-11-23/NQ/4_Hourly.png",
+          "src": "2026-11-23/NQ/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/3wUMKEnz/"
         },
         {
           "id": "c5",
           "label": "15m RTH",
-          "src": "plans/2026-11-23/NQ/5_15m_RTH.png",
+          "src": "2026-11-23/NQ/5_15m_RTH.png",
           "tv": "https://www.tradingview.com/x/J3nprRT8/"
         },
         {
           "id": "c6",
           "label": "15m ETH",
-          "src": "plans/2026-11-23/NQ/6_15m_ETH.png",
+          "src": "2026-11-23/NQ/6_15m_ETH.png",
           "tv": "https://www.tradingview.com/x/GY63a9dC/"
         }
       ],
@@ -911,37 +911,37 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-23/GC/1_Monthly.png",
+          "src": "2026-11-23/GC/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/cb1LOZjj/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-23/GC/2_Weekly.png",
+          "src": "2026-11-23/GC/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/HHKnerby/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-23/GC/3_Daily.png",
+          "src": "2026-11-23/GC/3_Daily.png",
           "tv": "https://www.tradingview.com/x/B24Odljv/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-11-23/GC/4_Hourly.png",
+          "src": "2026-11-23/GC/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/NLNeaCg5/"
         },
         {
           "id": "c5",
           "label": "15m",
-          "src": "plans/2026-11-23/GC/5_15m.png",
+          "src": "2026-11-23/GC/5_15m.png",
           "tv": "https://www.tradingview.com/x/GEIdw1Tg/"
         },
         {
           "id": "c6",
           "label": "Update",
-          "src": "plans/2026-11-23/GC/6_Update.png",
+          "src": "2026-11-23/GC/6_Update.png",
           "tv": "https://www.tradingview.com/x/iUQGivKd/"
         }
       ],
@@ -957,43 +957,43 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-24/NQ/1_Monthly.png",
+          "src": "2026-11-24/NQ/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/jaqIyJBd/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-24/NQ/2_Weekly.png",
+          "src": "2026-11-24/NQ/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/uKMuYfGl/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-24/NQ/3_Daily.png",
+          "src": "2026-11-24/NQ/3_Daily.png",
           "tv": "https://www.tradingview.com/x/2iZpYOqn/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-11-24/NQ/4_Hourly.png",
+          "src": "2026-11-24/NQ/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/agQ0etSx/"
         },
         {
           "id": "c5",
           "label": "15m RTH",
-          "src": "plans/2026-11-24/NQ/5_15m_RTH.png",
+          "src": "2026-11-24/NQ/5_15m_RTH.png",
           "tv": "https://www.tradingview.com/x/awkj0Lfw/"
         },
         {
           "id": "c6",
           "label": "15m ETH",
-          "src": "plans/2026-11-24/NQ/6_15m_ETH.png",
+          "src": "2026-11-24/NQ/6_15m_ETH.png",
           "tv": "https://www.tradingview.com/x/MeKeRnAL/"
         },
         {
           "id": "c7",
           "label": "Update",
-          "src": "plans/2026-11-24/NQ/7_Update.png",
+          "src": "2026-11-24/NQ/7_Update.png",
           "tv": "https://www.tradingview.com/x/avId7CZ0/"
         }
       ],
@@ -1007,31 +1007,31 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-24/GC/1_Monthly.png",
+          "src": "2026-11-24/GC/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/ISq4VV6R/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-24/GC/2_Weekly.png",
+          "src": "2026-11-24/GC/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/PraGZKbo/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-24/GC/3_Daily.png",
+          "src": "2026-11-24/GC/3_Daily.png",
           "tv": "https://www.tradingview.com/x/XrmcKkau/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-11-24/GC/4_Hourly.png",
+          "src": "2026-11-24/GC/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/vAbUyYDc/"
         },
         {
           "id": "c5",
           "label": "15m",
-          "src": "plans/2026-11-24/GC/5_15m.png",
+          "src": "2026-11-24/GC/5_15m.png",
           "tv": "https://www.tradingview.com/x/46i33ERU/"
         }
       ],
@@ -1047,19 +1047,19 @@
         {
           "id": "c1",
           "label": "Hourly",
-          "src": "plans/2026-11-25/NQ/1_Hourly.png",
+          "src": "2026-11-25/NQ/1_Hourly.png",
           "tv": "https://www.tradingview.com/x/rzqoSyoi/"
         },
         {
           "id": "c2",
           "label": "15m RTH",
-          "src": "plans/2026-11-25/NQ/2_15m_RTH.png",
+          "src": "2026-11-25/NQ/2_15m_RTH.png",
           "tv": "https://www.tradingview.com/x/BOPypmqM/"
         },
         {
           "id": "c3",
           "label": "15m ETH",
-          "src": "plans/2026-11-25/NQ/3_15m_ETH.png",
+          "src": "2026-11-25/NQ/3_15m_ETH.png",
           "tv": "https://www.tradingview.com/x/hLzRb5Na/"
         }
       ],
@@ -1073,31 +1073,31 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-25/GC/1_Monthly.png",
+          "src": "2026-11-25/GC/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/WLqPm87y/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-25/GC/2_Weekly.png",
+          "src": "2026-11-25/GC/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/WLqPm87y/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-25/GC/3_Daily.png",
+          "src": "2026-11-25/GC/3_Daily.png",
           "tv": "https://www.tradingview.com/x/KqVriXnc/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-11-25/GC/4_Hourly.png",
+          "src": "2026-11-25/GC/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/tYGFb0YP/"
         },
         {
           "id": "c5",
           "label": "15m",
-          "src": "plans/2026-11-25/GC/5_15m.png",
+          "src": "2026-11-25/GC/5_15m.png",
           "tv": "https://www.tradingview.com/x/8zBlUWOE/"
         }
       ],
@@ -1113,31 +1113,31 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-26/GC/1_Monthly.png",
+          "src": "2026-11-26/GC/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/CEdEHy4N/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-26/GC/2_Weekly.png",
+          "src": "2026-11-26/GC/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/ZyrWGmik/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-26/GC/3_Daily.png",
+          "src": "2026-11-26/GC/3_Daily.png",
           "tv": "https://www.tradingview.com/x/faD9MLfb/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-11-26/GC/4_Hourly.png",
+          "src": "2026-11-26/GC/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/ko2vvDZP/"
         },
         {
           "id": "c5",
           "label": "15m",
-          "src": "plans/2026-11-26/GC/5_15m.png",
+          "src": "2026-11-26/GC/5_15m.png",
           "tv": "https://www.tradingview.com/x/b3CKa9Bs/"
         }
       ],
@@ -1153,37 +1153,37 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-27/GC/1_Monthly.png",
+          "src": "2026-11-27/GC/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/M4IxnczM/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-27/GC/2_Weekly.png",
+          "src": "2026-11-27/GC/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/GZRyBii6/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-27/GC/3_Daily.png",
+          "src": "2026-11-27/GC/3_Daily.png",
           "tv": "https://www.tradingview.com/x/vo7JG7VY/"
         },
         {
           "id": "c4",
           "label": "Chart 4",
-          "src": "plans/2026-11-27/GC/4_Chart_4.png",
+          "src": "2026-11-27/GC/4_Chart_4.png",
           "tv": "https://www.tradingview.com/x/VKuC1zXO/"
         },
         {
           "id": "c5",
           "label": "Hourly",
-          "src": "plans/2026-11-27/GC/5_Hourly.png",
+          "src": "2026-11-27/GC/5_Hourly.png",
           "tv": "https://www.tradingview.com/x/fIUNR9IX/"
         },
         {
           "id": "c6",
           "label": "15m",
-          "src": "plans/2026-11-27/GC/6_15m.png",
+          "src": "2026-11-27/GC/6_15m.png",
           "tv": "https://www.tradingview.com/x/nUTJn1PB/"
         }
       ],
@@ -1199,25 +1199,25 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-30/NQ/1_Monthly.png",
+          "src": "2026-11-30/NQ/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/Jjmryf3R/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-30/NQ/2_Weekly.png",
+          "src": "2026-11-30/NQ/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/Oodccr8z/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-30/NQ/3_Daily.png",
+          "src": "2026-11-30/NQ/3_Daily.png",
           "tv": "https://www.tradingview.com/x/r2Av4KCn/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-11-30/NQ/4_Hourly.png",
+          "src": "2026-11-30/NQ/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/quUfGHgh/"
         }
       ],
@@ -1231,31 +1231,31 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-11-30/GC/1_Monthly.png",
+          "src": "2026-11-30/GC/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/OK5dRLTq/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-11-30/GC/2_Weekly.png",
+          "src": "2026-11-30/GC/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/6dRDmVRe/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-11-30/GC/3_Daily.png",
+          "src": "2026-11-30/GC/3_Daily.png",
           "tv": "https://www.tradingview.com/x/F3TmQXD0/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-11-30/GC/4_Hourly.png",
+          "src": "2026-11-30/GC/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/BNVd48t8/"
         },
         {
           "id": "c5",
           "label": "15m",
-          "src": "plans/2026-11-30/GC/5_15m.png",
+          "src": "2026-11-30/GC/5_15m.png",
           "tv": "https://www.tradingview.com/x/NvhmN3uM/"
         }
       ],
@@ -1271,13 +1271,13 @@
         {
           "id": "c1",
           "label": "Hourly",
-          "src": "plans/2026-12-01/GC/1_Hourly.png",
+          "src": "2026-12-01/GC/1_Hourly.png",
           "tv": "https://www.tradingview.com/x/ftA8VTo1/"
         },
         {
           "id": "c2",
           "label": "15m",
-          "src": "plans/2026-12-01/GC/2_15m.png",
+          "src": "2026-12-01/GC/2_15m.png",
           "tv": "https://www.tradingview.com/x/RZCcmBXz/"
         }
       ],
@@ -1291,43 +1291,43 @@
         {
           "id": "c1",
           "label": "Monthly",
-          "src": "plans/2026-12-01/NQ/1_Monthly.png",
+          "src": "2026-12-01/NQ/1_Monthly.png",
           "tv": "https://www.tradingview.com/x/SRHNY8wW/"
         },
         {
           "id": "c2",
           "label": "Weekly",
-          "src": "plans/2026-12-01/NQ/2_Weekly.png",
+          "src": "2026-12-01/NQ/2_Weekly.png",
           "tv": "https://www.tradingview.com/x/3chsPbGg/"
         },
         {
           "id": "c3",
           "label": "Daily",
-          "src": "plans/2026-12-01/NQ/3_Daily.png",
+          "src": "2026-12-01/NQ/3_Daily.png",
           "tv": "https://www.tradingview.com/x/MuYSSbIh/"
         },
         {
           "id": "c4",
           "label": "Hourly",
-          "src": "plans/2026-12-01/NQ/4_Hourly.png",
+          "src": "2026-12-01/NQ/4_Hourly.png",
           "tv": "https://www.tradingview.com/x/aXaZi3UH/"
         },
         {
           "id": "c5",
           "label": "15m RTH",
-          "src": "plans/2026-12-01/NQ/5_15m_RTH.png",
+          "src": "2026-12-01/NQ/5_15m_RTH.png",
           "tv": "https://www.tradingview.com/x/bd0s5dnd/"
         },
         {
           "id": "c6",
           "label": "15m ETH",
-          "src": "plans/2026-12-01/NQ/6_15m_ETH.png",
+          "src": "2026-12-01/NQ/6_15m_ETH.png",
           "tv": "https://www.tradingview.com/x/Ro4kuih1/"
         },
         {
           "id": "c7",
           "label": "Update",
-          "src": "plans/2026-12-01/NQ/7_Update.png",
+          "src": "2026-12-01/NQ/7_Update.png",
           "tv": "https://www.tradingview.com/x/amblrTQk/"
         }
       ],
@@ -1338,447 +1338,511 @@
     "NQ": {
       "title": "NQ | 2026-12-02 (WED) Plan",
       "notion_url": "https://app.notion.com/p/42a68cfb782b81ebae0df7541d4365a1",
-      "timestamp_hkt": "2026-12-02 22:31",
       "charts": [
         {
-          "tf": "Monthly",
-          "path": "plans/2026-12-02/NQ/monthly_WfjOMYTl.png",
-          "tv_url": "https://www.tradingview.com/x/WfjOMYTl/"
+          "id": "WfjOMYTl",
+          "label": "Monthly",
+          "src": "2026-12-02/NQ/monthly_WfjOMYTl.png",
+          "tv": "https://www.tradingview.com/x/WfjOMYTl/"
         },
         {
-          "tf": "Weekly",
-          "path": "plans/2026-12-02/NQ/weekly_FfG5p1P3.png",
-          "tv_url": "https://www.tradingview.com/x/FfG5p1P3/"
+          "id": "FfG5p1P3",
+          "label": "Weekly",
+          "src": "2026-12-02/NQ/weekly_FfG5p1P3.png",
+          "tv": "https://www.tradingview.com/x/FfG5p1P3/"
         },
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-02/NQ/daily_RpMWMkCI.png",
-          "tv_url": "https://www.tradingview.com/x/RpMWMkCI/"
+          "id": "RpMWMkCI",
+          "label": "Daily",
+          "src": "2026-12-02/NQ/daily_RpMWMkCI.png",
+          "tv": "https://www.tradingview.com/x/RpMWMkCI/"
         },
         {
-          "tf": "Hourly",
-          "path": "plans/2026-12-02/NQ/hourly_zE6mJd6W.png",
-          "tv_url": "https://www.tradingview.com/x/zE6mJd6W/"
+          "id": "zE6mJd6W",
+          "label": "Hourly",
+          "src": "2026-12-02/NQ/hourly_zE6mJd6W.png",
+          "tv": "https://www.tradingview.com/x/zE6mJd6W/"
         },
         {
-          "tf": "15m RTH",
-          "path": "plans/2026-12-02/NQ/15m_rth_YZYbhbMh.png",
-          "tv_url": "https://www.tradingview.com/x/YZYbhbMh/"
+          "id": "YZYbhbMh",
+          "label": "15m RTH",
+          "src": "2026-12-02/NQ/15m_rth_YZYbhbMh.png",
+          "tv": "https://www.tradingview.com/x/YZYbhbMh/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-02 22:31"
     },
     "GC": {
       "title": "GC | 2026-12-02 (TUE) Plan",
       "notion_url": "https://app.notion.com/p/42968cfb782b81ee8ac6dea96a2369f2",
-      "timestamp_hkt": "2026-12-02 06:49",
       "charts": [
         {
-          "tf": "Monthly",
-          "path": "plans/2026-12-02/GC/monthly_GaZ5hhTf.png",
-          "tv_url": "https://www.tradingview.com/x/GaZ5hhTf/"
+          "id": "GaZ5hhTf",
+          "label": "Monthly",
+          "src": "2026-12-02/GC/monthly_GaZ5hhTf.png",
+          "tv": "https://www.tradingview.com/x/GaZ5hhTf/"
         },
         {
-          "tf": "Weekly",
-          "path": "plans/2026-12-02/GC/weekly_7O4DIKTW.png",
-          "tv_url": "https://www.tradingview.com/x/7O4DIKTW/"
+          "id": "7O4DIKTW",
+          "label": "Weekly",
+          "src": "2026-12-02/GC/weekly_7O4DIKTW.png",
+          "tv": "https://www.tradingview.com/x/7O4DIKTW/"
         },
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-02/GC/daily_JeX2tU1F.png",
-          "tv_url": "https://www.tradingview.com/x/JeX2tU1F/"
+          "id": "JeX2tU1F",
+          "label": "Daily",
+          "src": "2026-12-02/GC/daily_JeX2tU1F.png",
+          "tv": "https://www.tradingview.com/x/JeX2tU1F/"
         },
         {
-          "tf": "Hourly",
-          "path": "plans/2026-12-02/GC/hourly_6s0zKbuh.png",
-          "tv_url": "https://www.tradingview.com/x/6s0zKbuh/"
+          "id": "6s0zKbuh",
+          "label": "Hourly",
+          "src": "2026-12-02/GC/hourly_6s0zKbuh.png",
+          "tv": "https://www.tradingview.com/x/6s0zKbuh/"
         },
         {
-          "tf": "15m",
-          "path": "plans/2026-12-02/GC/15m_h912pXDy.png",
-          "tv_url": "https://www.tradingview.com/x/h912pXDy/"
+          "id": "h912pXDy",
+          "label": "15m",
+          "src": "2026-12-02/GC/15m_h912pXDy.png",
+          "tv": "https://www.tradingview.com/x/h912pXDy/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-02 06:49"
     }
   },
   "2026-12-03": {
     "GC": {
       "title": "GC | 2026-12-03 (THU) Plan",
       "notion_url": "https://app.notion.com/p/42a68cfb782b8142a736d666f14595e9",
-      "timestamp_hkt": "2026-12-03 06:57",
       "charts": [
         {
-          "tf": "Weekly",
-          "path": "plans/2026-12-03/GC/weekly_Hhrg0vwp.png",
-          "tv_url": "https://www.tradingview.com/x/Hhrg0vwp/"
+          "id": "Hhrg0vwp",
+          "label": "Weekly",
+          "src": "2026-12-03/GC/weekly_Hhrg0vwp.png",
+          "tv": "https://www.tradingview.com/x/Hhrg0vwp/"
         },
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-03/GC/daily_mFk3OPlp.png",
-          "tv_url": "https://www.tradingview.com/x/mFk3OPlp/"
+          "id": "mFk3OPlp",
+          "label": "Daily",
+          "src": "2026-12-03/GC/daily_mFk3OPlp.png",
+          "tv": "https://www.tradingview.com/x/mFk3OPlp/"
         },
         {
-          "tf": "Hourly",
-          "path": "plans/2026-12-03/GC/hourly_CfcJmfZB.png",
-          "tv_url": "https://www.tradingview.com/x/CfcJmfZB/"
+          "id": "CfcJmfZB",
+          "label": "Hourly",
+          "src": "2026-12-03/GC/hourly_CfcJmfZB.png",
+          "tv": "https://www.tradingview.com/x/CfcJmfZB/"
         },
         {
-          "tf": "15m",
-          "path": "plans/2026-12-03/GC/15m_HPOeZQ5D.png",
-          "tv_url": "https://www.tradingview.com/x/HPOeZQ5D/"
+          "id": "HPOeZQ5D",
+          "label": "15m",
+          "src": "2026-12-03/GC/15m_HPOeZQ5D.png",
+          "tv": "https://www.tradingview.com/x/HPOeZQ5D/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-03 06:57"
     }
   },
   "2026-12-04": {
     "GC": {
       "title": "GC | 2026-12-04 (FRI) Plan",
       "notion_url": "https://app.notion.com/p/42b68cfb782b816ba643c3154b259af1",
-      "timestamp_hkt": "2026-12-04 06:28",
       "charts": [
         {
-          "tf": "Monthly",
-          "path": "plans/2026-12-04/GC/monthly_bzwmq2Kd.png",
-          "tv_url": "https://www.tradingview.com/x/bzwmq2Kd/"
+          "id": "bzwmq2Kd",
+          "label": "Monthly",
+          "src": "2026-12-04/GC/monthly_bzwmq2Kd.png",
+          "tv": "https://www.tradingview.com/x/bzwmq2Kd/"
         },
         {
-          "tf": "Weekly",
-          "path": "plans/2026-12-04/GC/weekly_7ezrHVau.png",
-          "tv_url": "https://www.tradingview.com/x/7ezrHVau/"
+          "id": "7ezrHVau",
+          "label": "Weekly",
+          "src": "2026-12-04/GC/weekly_7ezrHVau.png",
+          "tv": "https://www.tradingview.com/x/7ezrHVau/"
         },
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-04/GC/daily_a5XZCL31.png",
-          "tv_url": "https://www.tradingview.com/x/a5XZCL31/"
+          "id": "a5XZCL31",
+          "label": "Daily",
+          "src": "2026-12-04/GC/daily_a5XZCL31.png",
+          "tv": "https://www.tradingview.com/x/a5XZCL31/"
         },
         {
-          "tf": "Hourly",
-          "path": "plans/2026-12-04/GC/hourly_sNKEhnsT.png",
-          "tv_url": "https://www.tradingview.com/x/sNKEhnsT/"
+          "id": "sNKEhnsT",
+          "label": "Hourly",
+          "src": "2026-12-04/GC/hourly_sNKEhnsT.png",
+          "tv": "https://www.tradingview.com/x/sNKEhnsT/"
         },
         {
-          "tf": "15m",
-          "path": "plans/2026-12-04/GC/15m_fKHSoQWa.png",
-          "tv_url": "https://www.tradingview.com/x/fKHSoQWa/"
+          "id": "fKHSoQWa",
+          "label": "15m",
+          "src": "2026-12-04/GC/15m_fKHSoQWa.png",
+          "tv": "https://www.tradingview.com/x/fKHSoQWa/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-04 06:28"
     }
   },
   "2026-12-07": {
     "NQ": {
       "title": "NQ | 2026-12-07 (MON) Plan",
       "notion_url": "https://app.notion.com/p/42f68cfb782b81dc8237ee6eb6a50227",
-      "timestamp_hkt": "2026-12-07 22:10",
       "charts": [
         {
-          "tf": "Monthly",
-          "path": "plans/2026-12-07/NQ/monthly_O5MAfGuW.png",
-          "tv_url": "https://www.tradingview.com/x/O5MAfGuW/"
+          "id": "O5MAfGuW",
+          "label": "Monthly",
+          "src": "2026-12-07/NQ/monthly_O5MAfGuW.png",
+          "tv": "https://www.tradingview.com/x/O5MAfGuW/"
         },
         {
-          "tf": "Weekly",
-          "path": "plans/2026-12-07/NQ/weekly_W3qE1Odg.png",
-          "tv_url": "https://www.tradingview.com/x/W3qE1Odg/"
+          "id": "W3qE1Odg",
+          "label": "Weekly",
+          "src": "2026-12-07/NQ/weekly_W3qE1Odg.png",
+          "tv": "https://www.tradingview.com/x/W3qE1Odg/"
         },
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-07/NQ/daily_CCLCQGNU.png",
-          "tv_url": "https://www.tradingview.com/x/CCLCQGNU/"
+          "id": "CCLCQGNU",
+          "label": "Daily",
+          "src": "2026-12-07/NQ/daily_CCLCQGNU.png",
+          "tv": "https://www.tradingview.com/x/CCLCQGNU/"
         },
         {
-          "tf": "Hourly",
-          "path": "plans/2026-12-07/NQ/hourly_Z1VDvdPs.png",
-          "tv_url": "https://www.tradingview.com/x/Z1VDvdPs/"
+          "id": "Z1VDvdPs",
+          "label": "Hourly",
+          "src": "2026-12-07/NQ/hourly_Z1VDvdPs.png",
+          "tv": "https://www.tradingview.com/x/Z1VDvdPs/"
         },
         {
-          "tf": "15m RTH",
-          "path": "plans/2026-12-07/NQ/15m_rth_mU4KxmMi.png",
-          "tv_url": "https://www.tradingview.com/x/mU4KxmMi/"
+          "id": "mU4KxmMi",
+          "label": "15m RTH",
+          "src": "2026-12-07/NQ/15m_rth_mU4KxmMi.png",
+          "tv": "https://www.tradingview.com/x/mU4KxmMi/"
         },
         {
-          "tf": "15m ETH",
-          "path": "plans/2026-12-07/NQ/15m_eth_AuyLPozl.png",
-          "tv_url": "https://www.tradingview.com/x/AuyLPozl/"
+          "id": "AuyLPozl",
+          "label": "15m ETH",
+          "src": "2026-12-07/NQ/15m_eth_AuyLPozl.png",
+          "tv": "https://www.tradingview.com/x/AuyLPozl/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-07 22:10"
     },
     "GC": {
       "title": "GC | 2026-12-07 (MON) Plan",
       "notion_url": "https://app.notion.com/p/42e68cfb782b81d58140da56fe2dbbdc",
-      "timestamp_hkt": "2026-12-07 06:53",
       "charts": [
         {
-          "tf": "Monthly",
-          "path": "plans/2026-12-07/GC/monthly_r8X58t3C.png",
-          "tv_url": "https://www.tradingview.com/x/r8X58t3C/"
+          "id": "r8X58t3C",
+          "label": "Monthly",
+          "src": "2026-12-07/GC/monthly_r8X58t3C.png",
+          "tv": "https://www.tradingview.com/x/r8X58t3C/"
         },
         {
-          "tf": "Weekly",
-          "path": "plans/2026-12-07/GC/weekly_cTnPs0dH.png",
-          "tv_url": "https://www.tradingview.com/x/cTnPs0dH/"
+          "id": "cTnPs0dH",
+          "label": "Weekly",
+          "src": "2026-12-07/GC/weekly_cTnPs0dH.png",
+          "tv": "https://www.tradingview.com/x/cTnPs0dH/"
         },
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-07/GC/daily_CFhhQImE.png",
-          "tv_url": "https://www.tradingview.com/x/CFhhQImE/"
+          "id": "CFhhQImE",
+          "label": "Daily",
+          "src": "2026-12-07/GC/daily_CFhhQImE.png",
+          "tv": "https://www.tradingview.com/x/CFhhQImE/"
         },
         {
-          "tf": "Hourly 1",
-          "path": "plans/2026-12-07/GC/hourly_1_Leo0g8x4.png",
-          "tv_url": "https://www.tradingview.com/x/Leo0g8x4/"
+          "id": "Leo0g8x4",
+          "label": "Hourly 1",
+          "src": "2026-12-07/GC/hourly_1_Leo0g8x4.png",
+          "tv": "https://www.tradingview.com/x/Leo0g8x4/"
         },
         {
-          "tf": "Hourly 2",
-          "path": "plans/2026-12-07/GC/hourly_2_PrigT4he.png",
-          "tv_url": "https://www.tradingview.com/x/PrigT4he/"
+          "id": "PrigT4he",
+          "label": "Hourly 2",
+          "src": "2026-12-07/GC/hourly_2_PrigT4he.png",
+          "tv": "https://www.tradingview.com/x/PrigT4he/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-07 06:53"
     }
   },
   "2026-12-08": {
     "GC": {
       "title": "GC | 2026-12-08 (TUE) Plan",
       "notion_url": "https://app.notion.com/p/42f68cfb782b81e8bdc6cf4c395403aa",
-      "timestamp_hkt": "2026-12-08 07:03",
       "charts": [
         {
-          "tf": "Monthly",
-          "path": "plans/2026-12-08/GC/monthly_JzKDdr1R.png",
-          "tv_url": "https://www.tradingview.com/x/JzKDdr1R/"
+          "id": "JzKDdr1R",
+          "label": "Monthly",
+          "src": "2026-12-08/GC/monthly_JzKDdr1R.png",
+          "tv": "https://www.tradingview.com/x/JzKDdr1R/"
         },
         {
-          "tf": "Weekly",
-          "path": "plans/2026-12-08/GC/weekly_4OxJFUC5.png",
-          "tv_url": "https://www.tradingview.com/x/4OxJFUC5/"
+          "id": "4OxJFUC5",
+          "label": "Weekly",
+          "src": "2026-12-08/GC/weekly_4OxJFUC5.png",
+          "tv": "https://www.tradingview.com/x/4OxJFUC5/"
         },
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-08/GC/daily_U2KkpkJg.png",
-          "tv_url": "https://www.tradingview.com/x/U2KkpkJg/"
+          "id": "U2KkpkJg",
+          "label": "Daily",
+          "src": "2026-12-08/GC/daily_U2KkpkJg.png",
+          "tv": "https://www.tradingview.com/x/U2KkpkJg/"
         },
         {
-          "tf": "Hourly",
-          "path": "plans/2026-12-08/GC/hourly_OC0H9CFc.png",
-          "tv_url": "https://www.tradingview.com/x/OC0H9CFc/"
+          "id": "OC0H9CFc",
+          "label": "Hourly",
+          "src": "2026-12-08/GC/hourly_OC0H9CFc.png",
+          "tv": "https://www.tradingview.com/x/OC0H9CFc/"
         },
         {
-          "tf": "15m",
-          "path": "plans/2026-12-08/GC/15m_vazRkkVq.png",
-          "tv_url": "https://www.tradingview.com/x/vazRkkVq/"
+          "id": "vazRkkVq",
+          "label": "15m",
+          "src": "2026-12-08/GC/15m_vazRkkVq.png",
+          "tv": "https://www.tradingview.com/x/vazRkkVq/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-08 07:03"
     }
   },
   "2026-12-09": {
     "NQ": {
       "title": "NQ | 2026-12-09 (WED) Plan",
       "notion_url": "https://app.notion.com/p/43168cfb782b81bf93f3f1f9ba1a0d5b",
-      "timestamp_hkt": "2026-12-09 21:56",
       "charts": [
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-09/NQ/daily_dqzMIyMo.png",
-          "tv_url": "https://www.tradingview.com/x/dqzMIyMo/"
+          "id": "dqzMIyMo",
+          "label": "Daily",
+          "src": "2026-12-09/NQ/daily_dqzMIyMo.png",
+          "tv": "https://www.tradingview.com/x/dqzMIyMo/"
         },
         {
-          "tf": "Hourly",
-          "path": "plans/2026-12-09/NQ/hourly_IBkyiqeF.png",
-          "tv_url": "https://www.tradingview.com/x/IBkyiqeF/"
+          "id": "IBkyiqeF",
+          "label": "Hourly",
+          "src": "2026-12-09/NQ/hourly_IBkyiqeF.png",
+          "tv": "https://www.tradingview.com/x/IBkyiqeF/"
         },
         {
-          "tf": "15m RTH",
-          "path": "plans/2026-12-09/NQ/15m_rth_ttYgfxu8.png",
-          "tv_url": "https://www.tradingview.com/x/ttYgfxu8/"
+          "id": "ttYgfxu8",
+          "label": "15m RTH",
+          "src": "2026-12-09/NQ/15m_rth_ttYgfxu8.png",
+          "tv": "https://www.tradingview.com/x/ttYgfxu8/"
         },
         {
-          "tf": "15m ETH",
-          "path": "plans/2026-12-09/NQ/15m_eth_8vYWMc4A.png",
-          "tv_url": "https://www.tradingview.com/x/8vYWMc4A/"
+          "id": "8vYWMc4A",
+          "label": "15m ETH",
+          "src": "2026-12-09/NQ/15m_eth_8vYWMc4A.png",
+          "tv": "https://www.tradingview.com/x/8vYWMc4A/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-09 21:56"
     },
     "GC": {
       "title": "GC | 2026-12-09 (WED) Plan",
       "notion_url": "https://app.notion.com/p/43068cfb782b814e8260f058b01fa768",
-      "timestamp_hkt": "2026-12-09 06:41",
       "charts": [
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-09/GC/daily_D7oKPTH7.png",
-          "tv_url": "https://www.tradingview.com/x/D7oKPTH7/"
+          "id": "D7oKPTH7",
+          "label": "Daily",
+          "src": "2026-12-09/GC/daily_D7oKPTH7.png",
+          "tv": "https://www.tradingview.com/x/D7oKPTH7/"
         },
         {
-          "tf": "Hourly",
-          "path": "plans/2026-12-09/GC/hourly_0MW8v45W.png",
-          "tv_url": "https://www.tradingview.com/x/0MW8v45W/"
+          "id": "0MW8v45W",
+          "label": "Hourly",
+          "src": "2026-12-09/GC/hourly_0MW8v45W.png",
+          "tv": "https://www.tradingview.com/x/0MW8v45W/"
         },
         {
-          "tf": "15m",
-          "path": "plans/2026-12-09/GC/15m_hSAQ5iQS.png",
-          "tv_url": "https://www.tradingview.com/x/hSAQ5iQS/"
+          "id": "hSAQ5iQS",
+          "label": "15m",
+          "src": "2026-12-09/GC/15m_hSAQ5iQS.png",
+          "tv": "https://www.tradingview.com/x/hSAQ5iQS/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-09 06:41"
     }
   },
   "2026-12-10": {
     "NQ": {
       "title": "NQ | 2026-12-10 (THU) Plan",
       "notion_url": "https://app.notion.com/p/43268cfb782b81efbb63dc5eba839d17",
-      "timestamp_hkt": "2026-12-10 21:20",
       "charts": [
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-10/NQ/daily_rjhz0Ioq.png",
-          "tv_url": "https://www.tradingview.com/x/rjhz0Ioq/"
+          "id": "rjhz0Ioq",
+          "label": "Daily",
+          "src": "2026-12-10/NQ/daily_rjhz0Ioq.png",
+          "tv": "https://www.tradingview.com/x/rjhz0Ioq/"
         },
         {
-          "tf": "Hourly",
-          "path": "plans/2026-12-10/NQ/hourly_HjYCuSg4.png",
-          "tv_url": "https://www.tradingview.com/x/HjYCuSg4/"
+          "id": "HjYCuSg4",
+          "label": "Hourly",
+          "src": "2026-12-10/NQ/hourly_HjYCuSg4.png",
+          "tv": "https://www.tradingview.com/x/HjYCuSg4/"
         },
         {
-          "tf": "15m RTH",
-          "path": "plans/2026-12-10/NQ/15m_rth_9ot3dbIk.png",
-          "tv_url": "https://www.tradingview.com/x/9ot3dbIk/"
+          "id": "9ot3dbIk",
+          "label": "15m RTH",
+          "src": "2026-12-10/NQ/15m_rth_9ot3dbIk.png",
+          "tv": "https://www.tradingview.com/x/9ot3dbIk/"
         },
         {
-          "tf": "15m ETH",
-          "path": "plans/2026-12-10/NQ/15m_eth_sMuaF7he.png",
-          "tv_url": "https://www.tradingview.com/x/sMuaF7he/"
+          "id": "sMuaF7he",
+          "label": "15m ETH",
+          "src": "2026-12-10/NQ/15m_eth_sMuaF7he.png",
+          "tv": "https://www.tradingview.com/x/sMuaF7he/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-10 21:20"
     }
   },
   "2026-12-11": {
     "GC": {
       "title": "GC | 2026-12-11 (FRI) Plan",
       "notion_url": "https://app.notion.com/p/43268cfb782b81329e37f05e8ba9960a",
-      "timestamp_hkt": "2026-12-11 07:19",
       "charts": [
         {
-          "tf": "Weekly",
-          "path": "plans/2026-12-11/GC/weekly_oBO4CxJo.png",
-          "tv_url": "https://www.tradingview.com/x/oBO4CxJo/"
+          "id": "oBO4CxJo",
+          "label": "Weekly",
+          "src": "2026-12-11/GC/weekly_oBO4CxJo.png",
+          "tv": "https://www.tradingview.com/x/oBO4CxJo/"
         },
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-11/GC/daily_awajnTDF.png",
-          "tv_url": "https://www.tradingview.com/x/awajnTDF/"
+          "id": "awajnTDF",
+          "label": "Daily",
+          "src": "2026-12-11/GC/daily_awajnTDF.png",
+          "tv": "https://www.tradingview.com/x/awajnTDF/"
         },
         {
-          "tf": "Hourly",
-          "path": "plans/2026-12-11/GC/hourly_2v1kQxmo.png",
-          "tv_url": "https://www.tradingview.com/x/2v1kQxmo/"
+          "id": "2v1kQxmo",
+          "label": "Hourly",
+          "src": "2026-12-11/GC/hourly_2v1kQxmo.png",
+          "tv": "https://www.tradingview.com/x/2v1kQxmo/"
         },
         {
-          "tf": "15m",
-          "path": "plans/2026-12-11/GC/15m_uQSdrc2I.png",
-          "tv_url": "https://www.tradingview.com/x/uQSdrc2I/"
+          "id": "uQSdrc2I",
+          "label": "15m",
+          "src": "2026-12-11/GC/15m_uQSdrc2I.png",
+          "tv": "https://www.tradingview.com/x/uQSdrc2I/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-11 07:19"
     }
   },
   "2026-12-14": {
     "NQ": {
       "title": "NQ | 2026-12-14 (MON) Plan",
       "notion_url": "https://app.notion.com/p/43668cfb782b8171b87dfd9c6c3f335b",
-      "timestamp_hkt": "2026-12-14 22:29",
       "charts": [
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-14/NQ/daily_AaULYVyk.png",
-          "tv_url": "https://www.tradingview.com/x/AaULYVyk/"
+          "id": "AaULYVyk",
+          "label": "Daily",
+          "src": "2026-12-14/NQ/daily_AaULYVyk.png",
+          "tv": "https://www.tradingview.com/x/AaULYVyk/"
         },
         {
-          "tf": "Hourly",
-          "path": "plans/2026-12-14/NQ/hourly_UPdu95Yw.png",
-          "tv_url": "https://www.tradingview.com/x/UPdu95Yw/"
+          "id": "UPdu95Yw",
+          "label": "Hourly",
+          "src": "2026-12-14/NQ/hourly_UPdu95Yw.png",
+          "tv": "https://www.tradingview.com/x/UPdu95Yw/"
         },
         {
-          "tf": "15m RTH",
-          "path": "plans/2026-12-14/NQ/15m_rth_5AxfqDIU.png",
-          "tv_url": "https://www.tradingview.com/x/5AxfqDIU/"
+          "id": "5AxfqDIU",
+          "label": "15m RTH",
+          "src": "2026-12-14/NQ/15m_rth_5AxfqDIU.png",
+          "tv": "https://www.tradingview.com/x/5AxfqDIU/"
         },
         {
-          "tf": "15m ETH",
-          "path": "plans/2026-12-14/NQ/15m_eth_iQSNKh1C.png",
-          "tv_url": "https://www.tradingview.com/x/iQSNKh1C/"
+          "id": "iQSNKh1C",
+          "label": "15m ETH",
+          "src": "2026-12-14/NQ/15m_eth_iQSNKh1C.png",
+          "tv": "https://www.tradingview.com/x/iQSNKh1C/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-14 22:29"
     },
     "GC": {
       "title": "GC | 2026-12-14 (MON) Plan",
       "notion_url": "https://app.notion.com/p/43568cfb782b81ecbaaed40f0cf97853",
-      "timestamp_hkt": "2026-12-14 07:04",
       "charts": [
         {
-          "tf": "Weekly",
-          "path": "plans/2026-12-14/GC/weekly_Zniyy4aU.png",
-          "tv_url": "https://www.tradingview.com/x/Zniyy4aU/"
+          "id": "Zniyy4aU",
+          "label": "Weekly",
+          "src": "2026-12-14/GC/weekly_Zniyy4aU.png",
+          "tv": "https://www.tradingview.com/x/Zniyy4aU/"
         },
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-14/GC/daily_2BKLWYCx.png",
-          "tv_url": "https://www.tradingview.com/x/2BKLWYCx/"
+          "id": "2BKLWYCx",
+          "label": "Daily",
+          "src": "2026-12-14/GC/daily_2BKLWYCx.png",
+          "tv": "https://www.tradingview.com/x/2BKLWYCx/"
         },
         {
-          "tf": "Hourly",
-          "path": "plans/2026-12-14/GC/hourly_A4JRVP6J.png",
-          "tv_url": "https://www.tradingview.com/x/A4JRVP6J/"
+          "id": "A4JRVP6J",
+          "label": "Hourly",
+          "src": "2026-12-14/GC/hourly_A4JRVP6J.png",
+          "tv": "https://www.tradingview.com/x/A4JRVP6J/"
         },
         {
-          "tf": "15m",
-          "path": "plans/2026-12-14/GC/15m_aUnLW68F.png",
-          "tv_url": "https://www.tradingview.com/x/aUnLW68F/"
+          "id": "aUnLW68F",
+          "label": "15m",
+          "src": "2026-12-14/GC/15m_aUnLW68F.png",
+          "tv": "https://www.tradingview.com/x/aUnLW68F/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-14 07:04"
     }
   },
   "2026-12-15": {
     "GC": {
       "title": "GC | 2026-12-15 (TUE) Plan",
       "notion_url": "https://app.notion.com/p/43668cfb782b810bba79d8f678954744",
-      "timestamp_hkt": "2026-12-15 06:56",
       "charts": [
         {
-          "tf": "Weekly",
-          "path": "plans/2026-12-15/GC/weekly_SRHW0FRs.png",
-          "tv_url": "https://www.tradingview.com/x/SRHW0FRs/"
+          "id": "SRHW0FRs",
+          "label": "Weekly",
+          "src": "2026-12-15/GC/weekly_SRHW0FRs.png",
+          "tv": "https://www.tradingview.com/x/SRHW0FRs/"
         },
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-15/GC/daily_rww1gCMm.png",
-          "tv_url": "https://www.tradingview.com/x/rww1gCMm/"
+          "id": "rww1gCMm",
+          "label": "Daily",
+          "src": "2026-12-15/GC/daily_rww1gCMm.png",
+          "tv": "https://www.tradingview.com/x/rww1gCMm/"
         },
         {
-          "tf": "Hourly",
-          "path": "plans/2026-12-15/GC/hourly_ftc3MtRK.png",
-          "tv_url": "https://www.tradingview.com/x/ftc3MtRK/"
+          "id": "ftc3MtRK",
+          "label": "Hourly",
+          "src": "2026-12-15/GC/hourly_ftc3MtRK.png",
+          "tv": "https://www.tradingview.com/x/ftc3MtRK/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-15 06:56"
     }
   },
   "2026-12-16": {
     "GC": {
       "title": "GC | 2026-12-16 (WED) Plan",
       "notion_url": "https://app.notion.com/p/43768cfb782b818aa8f8fdc53680e44e",
-      "timestamp_hkt": "2026-12-16 06:37",
       "charts": [
         {
-          "tf": "Daily",
-          "path": "plans/2026-12-16/GC/daily_3FM7N0xj.png",
-          "tv_url": "https://www.tradingview.com/x/3FM7N0xj/"
+          "id": "3FM7N0xj",
+          "label": "Daily",
+          "src": "2026-12-16/GC/daily_3FM7N0xj.png",
+          "tv": "https://www.tradingview.com/x/3FM7N0xj/"
         },
         {
-          "tf": "Hourly",
-          "path": "plans/2026-12-16/GC/hourly_6tWRNGjK.png",
-          "tv_url": "https://www.tradingview.com/x/6tWRNGjK/"
+          "id": "6tWRNGjK",
+          "label": "Hourly",
+          "src": "2026-12-16/GC/hourly_6tWRNGjK.png",
+          "tv": "https://www.tradingview.com/x/6tWRNGjK/"
         },
         {
-          "tf": "5m",
-          "path": "plans/2026-12-16/GC/5m_opP7ClMc.png",
-          "tv_url": "https://www.tradingview.com/x/opP7ClMc/"
+          "id": "opP7ClMc",
+          "label": "5m",
+          "src": "2026-12-16/GC/5m_opP7ClMc.png",
+          "tv": "https://www.tradingview.com/x/opP7ClMc/"
         }
-      ]
+      ],
+      "created_hkt": "2026-12-16 06:37"
     }
   }
 }

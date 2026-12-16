@@ -923,14 +923,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
       if (currentPlanChartIdx >= plan.charts.length) currentPlanChartIdx = plan.charts.length - 1;
       const activeChart = plan.charts[currentPlanChartIdx] || plan.charts[0];
-      const imgSrc = PLAN_IMG_PREFIX + activeChart.src;
+      const rawSrc = activeChart.src || activeChart.path || '';
+      const normSrc = rawSrc.startsWith('plans/') ? rawSrc.slice(6) : rawSrc;
+      const imgSrc = PLAN_IMG_PREFIX + normSrc;
+      const activeLabel = activeChart.label || activeChart.tf || 'Chart';
+      const activeTv = activeChart.tv || activeChart.tv_url || '';
 
       const tabsHtml = plan.charts.map((c, idx) => {
         const isAct = idx === currentPlanChartIdx;
         const cls = isAct
           ? 'px-3 py-1 rounded-lg bg-purple-500/20 text-purple-200 border border-purple-500/40 font-bold'
           : 'px-3 py-1 rounded-lg bg-[#0b0e14] text-[#8b9bb4] hover:text-white border border-[#1e2638]';
-        return `<button onclick="selectPlanChart(${idx})" class="text-xs transition-all ${cls}">${c.label}</button>`;
+        return `<button onclick="selectPlanChart(${idx})" class="text-xs transition-all ${cls}">${c.label || c.tf || ''}</button>`;
       }).join('');
 
       const levelsHtml = (plan.levels && plan.levels.length > 0)
@@ -950,15 +954,15 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           <div class="flex flex-wrap items-center justify-between gap-2 flex-shrink-0">
             <div class="flex items-center gap-1.5 flex-wrap">${tabsHtml}</div>
             <div class="flex items-center gap-2 text-[11px]">
-              <span class="text-[#8b9bb4] font-mono">${plan.created_hkt || currentSelectedDate}</span>
-              ${activeChart.tv ? `<a href="${activeChart.tv}" target="_blank" class="px-2 py-1 rounded-lg bg-[#0b0e14] hover:bg-[#1e2638] text-gray-300 border border-[#1e2638] transition-all">TV 原圖 ↗</a>` : ''}
+              <span class="text-[#8b9bb4] font-mono">${plan.created_hkt || plan.timestamp_hkt || currentSelectedDate}</span>
+              ${activeTv ? `<a href="${activeTv}" target="_blank" class="px-2 py-1 rounded-lg bg-[#0b0e14] hover:bg-[#1e2638] text-gray-300 border border-[#1e2638] transition-all">TV 原圖 ↗</a>` : ''}
               <a href="${plan.notion_url}" target="_blank" class="px-2.5 py-1 rounded-lg bg-[#1e2638] hover:bg-[#2b354d] text-blue-300 font-semibold transition-all">開啟 Notion 原頁 ↗</a>
             </div>
           </div>
 
           <div class="w-full min-h-[300px] sm:min-h-[350px] bg-[#0b0e14] rounded-xl border border-[#1e2638] flex items-center justify-center p-1.5 relative group">
-            <img src="${imgSrc}" alt="${activeChart.label}"
-                 onclick="openPlanLightbox('${imgSrc}', '${plan.title.replace(/'/g, '')} — ${activeChart.label}')"
+            <img src="${imgSrc}" alt="${activeLabel}"
+                 onclick="openPlanLightbox('${imgSrc}', '${plan.title.replace(/'/g, '')} — ${activeLabel}')"
                  class="w-full h-auto max-h-[460px] object-contain rounded-lg cursor-zoom-in transition-transform" />
             <span class="absolute bottom-2 right-2 px-2 py-1 rounded-lg bg-black/70 text-[10px] text-gray-300 opacity-80 group-hover:opacity-100 pointer-events-none">🔍 點擊放大全螢幕檢視</span>
           </div>
