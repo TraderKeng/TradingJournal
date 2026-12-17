@@ -851,7 +851,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     const REVIEWS_STORAGE_KEY = 'traderkeng_tradovate_reviews';
 
     const dailyPlansDb = __DAILY_PLANS_JSON__;
-    const PLAN_IMG_PREFIX = '../';
+    const PLAN_IMG_PREFIX = '../plans/';
     const SYMBOL_TO_PLAN_FAMILY = {
       'MNQ': 'NQ', 'NQ': 'NQ', 'NAS100': 'NQ',
       'MGC': 'GC', 'GC': 'GC', 'XAUUSD': 'GC',
