@@ -23,6 +23,56 @@ PLANS_INDEX_PATH = os.path.join(REPO_DIR, "plans", "plans_index.json")
 TRADOVATE_BUILDER = os.path.join(REPO_DIR, "scripts", "build_tradovate_dashboard.py")
 
 
+def validate_and_normalize_plans():
+    """Ensure plans_index.json uses canonical keys and every image exists on disk."""
+    if not os.path.exists(PLANS_INDEX_PATH):
+        return
+    with open(PLANS_INDEX_PATH, "r", encoding="utf-8") as f:
+        plans = json.load(f)
+
+    plans_dir = os.path.dirname(PLANS_INDEX_PATH)
+    changed = False
+    missing = []
+
+    for dk, syms in plans.items():
+        for sym, entry in syms.items():
+            if "timestamp_hkt" in entry and "created_hkt" not in entry:
+                entry["created_hkt"] = entry.pop("timestamp_hkt")
+                changed = True
+            new_charts = []
+            for c in entry.get("charts", []):
+                src = c.get("src") or c.get("path", "")
+                if src.startswith("plans/"):
+                    src = src[len("plans/"):]
+                label = c.get("label") or c.get("tf", "")
+                tv = c.get("tv") or c.get("tv_url", "")
+                cid = c.get("id") or os.path.splitext(os.path.basename(src))[0].split("_")[-1]
+                norm = {"id": cid, "label": label, "src": src, "tv": tv}
+                if c != norm:
+                    changed = True
+                fp = os.path.join(plans_dir, src)
+                if not os.path.exists(fp) or os.path.getsize(fp) == 0:
+                    missing.append(fp)
+                new_charts.append(norm)
+            entry["charts"] = new_charts
+
+    if changed:
+        with open(PLANS_INDEX_PATH, "w", encoding="utf-8") as f:
+            json.dump(plans, f, ensure_ascii=False, indent=2)
+        print("Normalized plans_index.json schema automatically.")
+
+    if missing:
+        raise RuntimeError(f"Missing/empty plan images: {missing[:5]} (total {len(missing)})")
+
+    # Guardrail: verify PLAN_IMG_PREFIX in both dashboards
+    with open(CTRADER_HTML_PATH, "r", encoding="utf-8") as f:
+        if "const PLAN_IMG_PREFIX = './plans/';" not in f.read():
+            raise RuntimeError("index.html missing expected PLAN_IMG_PREFIX = './plans/'")
+    with open(TRADOVATE_BUILDER, "r", encoding="utf-8") as f:
+        if "const PLAN_IMG_PREFIX = '../plans/';" not in f.read():
+            raise RuntimeError("build_tradovate_dashboard.py missing expected PLAN_IMG_PREFIX = '../plans/'")
+
+
 def update_ctrader_html_in_place():
     if not os.path.exists(CTRADER_HTML_PATH) or not os.path.exists(CTRADER_DATA_PATH):
         print("Skipping cTrader HTML update (missing files).")
@@ -108,6 +158,7 @@ def git_publish():
 
 def main():
     print(f"[{datetime.now(HKT).isoformat()}] Running unified safe dashboard sync...")
+    validate_and_normalize_plans()
     update_ctrader_html_in_place()
     rebuild_tradovate()
     if "--no-push" not in sys.argv:
