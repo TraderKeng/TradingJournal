@@ -1844,5 +1844,38 @@
       ],
       "created_hkt": "2026-12-16 06:37"
     }
+  },
+  "2026-12-17": {
+    "GC": {
+      "title": "GC | 2026-12-17 (WED) Plan",
+      "created_hkt": "2026-12-17 07:12",
+      "notion_url": "https://app.notion.com/p/43868cfb782b81b0a660c299c02f0a7d",
+      "charts": [
+        {
+          "id": "kbJVmTHI",
+          "label": "Weekly",
+          "src": "2026-12-17/GC/weekly_kbJVmTHI.png",
+          "tv": "https://www.tradingview.com/x/kbJVmTHI/"
+        },
+        {
+          "id": "vldLVZbz",
+          "label": "Daily",
+          "src": "2026-12-17/GC/daily_vldLVZbz.png",
+          "tv": "https://www.tradingview.com/x/vldLVZbz/"
+        },
+        {
+          "id": "ox3wK8cN",
+          "label": "Hourly",
+          "src": "2026-12-17/GC/hourly_ox3wK8cN.png",
+          "tv": "https://www.tradingview.com/x/ox3wK8cN/"
+        },
+        {
+          "id": "ox3wK8cN",
+          "label": "15m",
+          "src": "2026-12-17/GC/15m_ox3wK8cN.png",
+          "tv": "https://www.tradingview.com/x/ox3wK8cN/"
+        }
+      ]
+    }
   }
 }
