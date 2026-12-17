@@ -62,6 +62,7 @@ def get_commission_rate(account_id: str, sym: str) -> float:
 PRICE_DECIMALS = {
     "6B": 4,
     "6E": 4,
+    "6N": 4,
 }
 
 # Known PropFirm account statuses (any future new Account ID auto-defaults to Active)
