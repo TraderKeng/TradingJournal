@@ -1969,5 +1969,32 @@
         }
       ]
     }
+  },
+  "2026-12-22": {
+    "GC": {
+      "title": "GC | 2026-12-22 (TUE) Plan",
+      "created_hkt": "2026-12-22 06:54",
+      "notion_url": "https://app.notion.com/p/43d68cfb782b8145b29dc59a8e6e1961",
+      "charts": [
+        {
+          "id": "0I4SWKrM",
+          "label": "Weekly",
+          "src": "2026-12-22/GC/weekly_0I4SWKrM.png",
+          "tv": "https://www.tradingview.com/x/0I4SWKrM/"
+        },
+        {
+          "id": "ez5s7QdX",
+          "label": "Daily",
+          "src": "2026-12-22/GC/daily_ez5s7QdX.png",
+          "tv": "https://www.tradingview.com/x/ez5s7QdX/"
+        },
+        {
+          "id": "DAR4TF2s",
+          "label": "Hourly",
+          "src": "2026-12-22/GC/hourly_DAR4TF2s.png",
+          "tv": "https://www.tradingview.com/x/DAR4TF2s/"
+        }
+      ]
+    }
   }
 }
