@@ -2041,5 +2041,44 @@
         }
       ]
     }
+  },
+  "2026-12-24": {
+    "NQ": {
+      "title": "NQ | 2026-12-24 (THU) Plan",
+      "created_hkt": "2026-12-24 21:03",
+      "notion_url": "https://app.notion.com/p/44068cfb782b8169b0ccd4d780df5e16",
+      "charts": [
+        {
+          "id": "9G6T1Pou",
+          "label": "Weekly",
+          "src": "2026-12-24/NQ/weekly_9G6T1Pou.png",
+          "tv": "https://www.tradingview.com/x/9G6T1Pou/"
+        },
+        {
+          "id": "QZW41Ohq",
+          "label": "Daily",
+          "src": "2026-12-24/NQ/daily_QZW41Ohq.png",
+          "tv": "https://www.tradingview.com/x/QZW41Ohq/"
+        },
+        {
+          "id": "SoV6B2b3",
+          "label": "Hourly",
+          "src": "2026-12-24/NQ/hourly_SoV6B2b3.png",
+          "tv": "https://www.tradingview.com/x/SoV6B2b3/"
+        },
+        {
+          "id": "N9Ca4bgd",
+          "label": "15m",
+          "src": "2026-12-24/NQ/15m_N9Ca4bgd.png",
+          "tv": "https://www.tradingview.com/x/N9Ca4bgd/"
+        },
+        {
+          "id": "HNzz6fhd",
+          "label": "1m",
+          "src": "2026-12-24/NQ/1m_HNzz6fhd.png",
+          "tv": "https://www.tradingview.com/x/HNzz6fhd/"
+        }
+      ]
+    }
   }
 }
