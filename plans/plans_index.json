@@ -2079,6 +2079,31 @@
           "tv": "https://www.tradingview.com/x/HNzz6fhd/"
         }
       ]
+    },
+    "GC": {
+      "title": "GC | 2026-12-24 (THU) Plan",
+      "created_hkt": "2026-12-24 21:20",
+      "notion_url": "https://app.notion.com/p/44068cfb782b8175b8e4c7cfcf5bab04",
+      "charts": [
+        {
+          "id": "Dtug85wd",
+          "label": "Daily",
+          "src": "2026-12-24/GC/daily_Dtug85wd.png",
+          "tv": "https://www.tradingview.com/x/Dtug85wd/"
+        },
+        {
+          "id": "04AeZbF4",
+          "label": "Hourly",
+          "src": "2026-12-24/GC/hourly_04AeZbF4.png",
+          "tv": "https://www.tradingview.com/x/04AeZbF4/"
+        },
+        {
+          "id": "K1qO7W4r",
+          "label": "15m",
+          "src": "2026-12-24/GC/15m_K1qO7W4r.png",
+          "tv": "https://www.tradingview.com/x/K1qO7W4r/"
+        }
+      ]
     }
   }
 }
